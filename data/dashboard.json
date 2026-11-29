@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T18:53:22+00:00",
+  "generated_at": "2026-11-29T00:32:12+00:00",
   "project": "advertising-control-pages",
   "client_login": "e-20027205",
   "data_sources": {
@@ -8,10 +8,10 @@
       "status": "ok",
       "message": "Yandex Direct report downloaded.",
       "http_status": 200,
-      "request_id": "8334468968684173144",
-      "updated_at": "2026-11-28T18:53:14+00:00",
+      "request_id": "2034300757194426616",
+      "updated_at": "2026-11-29T00:32:05+00:00",
       "report_type": "AD_PERFORMANCE_REPORT",
-      "date_range": "2026-09-05..2026-11-28"
+      "date_range": "2026-09-05..2026-11-29"
     },
     "lead_control": {
       "status": "ok",
@@ -83,8 +83,8 @@
             "tilda_submit_visit_not_in_metrika_map": 1
           },
           "today": {
-            "total": 1,
-            "with_client_id": 1,
+            "total": 0,
+            "with_client_id": 0,
             "without_client_id": 0,
             "metrika_matched": 0
           },
@@ -147,9 +147,9 @@
             "no_phone_or_time": 1
           },
           "today": {
-            "total": 3,
+            "total": 0,
             "with_ad_ids": 0,
-            "without_ad_ids": 3,
+            "without_ad_ids": 0,
             "with_callibri": 0
           },
           "last_7_days": {
@@ -216,7 +216,7 @@
   },
   "kpi": {
     "cost": 732854.08,
-    "impressions": 1491550,
+    "impressions": 1491557,
     "clicks": 17620,
     "ctr": 1.18,
     "cpc": 41.59,
@@ -235,7 +235,7 @@
       "end": "2026-11-28",
       "kpi": {
         "cost": 13200.77,
-        "impressions": 36033,
+        "impressions": 36040,
         "clicks": 873,
         "ctr": 2.42,
         "cpc": 15.12,
@@ -252,7 +252,7 @@
         "row_count": 73,
         "totals": {
           "cost": 13200.77,
-          "impressions": 36033,
+          "impressions": 36040,
           "clicks": 873,
           "ctr": 2.42,
           "cpc": 15.12,
@@ -265,7 +265,7 @@
         "breakdown": [
           {
             "cost": 8550.4,
-            "impressions": 23405,
+            "impressions": 23409,
             "clicks": 612,
             "ctr": 2.61,
             "cpc": 13.97,
@@ -284,7 +284,7 @@
           },
           {
             "cost": 2133.69,
-            "impressions": 4889,
+            "impressions": 4891,
             "clicks": 185,
             "ctr": 3.78,
             "cpc": 11.53,
@@ -436,9 +436,9 @@
           },
           {
             "cost": 4.23,
-            "impressions": 17,
+            "impressions": 18,
             "clicks": 3,
-            "ctr": 17.65,
+            "ctr": 16.67,
             "cpc": 1.41,
             "direct_conversions": null,
             "revenue": null,
@@ -5448,7 +5448,7 @@
       "end": "2026-11-28",
       "kpi": {
         "cost": 177223.53,
-        "impressions": 333702,
+        "impressions": 333709,
         "clicks": 3267,
         "ctr": 0.98,
         "cpc": 54.25,
@@ -5465,7 +5465,7 @@
         "row_count": 1377,
         "totals": {
           "cost": 177223.53,
-          "impressions": 333702,
+          "impressions": 333709,
           "clicks": 3267,
           "ctr": 0.98,
           "cpc": 54.25,
@@ -5497,7 +5497,7 @@
           },
           {
             "cost": 18925.02,
-            "impressions": 62541,
+            "impressions": 62545,
             "clicks": 1335,
             "ctr": 2.13,
             "cpc": 14.18,
@@ -5554,7 +5554,7 @@
           },
           {
             "cost": 5990.22,
-            "impressions": 19420,
+            "impressions": 19422,
             "clicks": 309,
             "ctr": 1.59,
             "cpc": 19.39,
@@ -7625,9 +7625,9 @@
           },
           {
             "cost": 101.17,
-            "impressions": 531,
+            "impressions": 532,
             "clicks": 34,
-            "ctr": 6.4,
+            "ctr": 6.39,
             "cpc": 2.98,
             "direct_conversions": 1.0,
             "revenue": null,
@@ -14586,7 +14586,7 @@
             },
             {
               "cost": 18925.02,
-              "impressions": 62541,
+              "impressions": 62545,
               "clicks": 1335,
               "ctr": 2.13,
               "cpc": 14.18,
@@ -14849,7 +14849,7 @@
       "end": "2026-11-28",
       "kpi": {
         "cost": 732854.08,
-        "impressions": 1491550,
+        "impressions": 1491557,
         "clicks": 17620,
         "ctr": 1.18,
         "cpc": 41.59,
@@ -14866,7 +14866,7 @@
         "row_count": 6128,
         "totals": {
           "cost": 732854.08,
-          "impressions": 1491550,
+          "impressions": 1491557,
           "clicks": 17620,
           "ctr": 1.18,
           "cpc": 41.59,
@@ -14917,7 +14917,7 @@
           },
           {
             "cost": 36790.1,
-            "impressions": 149961,
+            "impressions": 149963,
             "clicks": 3688,
             "ctr": 2.46,
             "cpc": 9.98,
@@ -14936,7 +14936,7 @@
           },
           {
             "cost": 22952.7,
-            "impressions": 83060,
+            "impressions": 83064,
             "clicks": 1552,
             "ctr": 1.87,
             "cpc": 14.79,
@@ -15240,7 +15240,7 @@
           },
           {
             "cost": 5634.71,
-            "impressions": 18240,
+            "impressions": 18241,
             "clicks": 482,
             "ctr": 2.64,
             "cpc": 11.69,
@@ -24405,7 +24405,7 @@
             },
             {
               "cost": 36790.1,
-              "impressions": 149961,
+              "impressions": 149963,
               "clicks": 3688,
               "ctr": 2.46,
               "cpc": 9.98,
@@ -24424,7 +24424,7 @@
             },
             {
               "cost": 22952.7,
-              "impressions": 83060,
+              "impressions": 83064,
               "clicks": 1552,
               "ctr": 1.87,
               "cpc": 14.79,
@@ -24538,7 +24538,7 @@
             },
             {
               "cost": 5634.71,
-              "impressions": 18240,
+              "impressions": 18241,
               "clicks": 482,
               "ctr": 2.64,
               "cpc": 11.69,
@@ -25029,7 +25029,7 @@
       "end": "2026-11-28",
       "kpi": {
         "cost": 2111905.49,
-        "impressions": 6046965,
+        "impressions": 6046972,
         "clicks": 79558,
         "ctr": 1.32,
         "cpc": 26.55,
@@ -25046,7 +25046,7 @@
         "row_count": 19102,
         "totals": {
           "cost": 2111905.49,
-          "impressions": 6046965,
+          "impressions": 6046972,
           "clicks": 79558,
           "ctr": 1.32,
           "cpc": 26.55,
@@ -25135,7 +25135,7 @@
           },
           {
             "cost": 46388.27,
-            "impressions": 211903,
+            "impressions": 211905,
             "clicks": 5095,
             "ctr": 2.4,
             "cpc": 9.1,
@@ -25230,7 +25230,7 @@
           },
           {
             "cost": 39841.35,
-            "impressions": 264592,
+            "impressions": 264596,
             "clicks": 2860,
             "ctr": 1.08,
             "cpc": 13.93,
@@ -25553,7 +25553,7 @@
           },
           {
             "cost": 14003.03,
-            "impressions": 55503,
+            "impressions": 55504,
             "clicks": 1115,
             "ctr": 2.01,
             "cpc": 12.56,
@@ -34642,7 +34642,7 @@
             },
             {
               "cost": 46388.27,
-              "impressions": 211903,
+              "impressions": 211905,
               "clicks": 5095,
               "ctr": 2.4,
               "cpc": 9.1,
@@ -34737,7 +34737,7 @@
             },
             {
               "cost": 39841.35,
-              "impressions": 264592,
+              "impressions": 264596,
               "clicks": 2860,
               "ctr": 1.08,
               "cpc": 13.93,
@@ -34984,7 +34984,7 @@
             },
             {
               "cost": 14003.03,
-              "impressions": 55503,
+              "impressions": 55504,
               "clicks": 1115,
               "ctr": 2.01,
               "cpc": 12.56,
@@ -35321,17 +35321,17 @@
     }
   },
   "direct": {
-    "row_count": 19102,
+    "row_count": 19108,
     "totals": {
-      "cost": 2111905.49,
-      "impressions": 6046965,
-      "clicks": 79558,
+      "cost": 2111979.33,
+      "impressions": 6046987,
+      "clicks": 79562,
       "ctr": 1.32,
       "cpc": 26.55,
-      "direct_conversions": 20341.0,
+      "direct_conversions": 20342.0,
       "revenue": null,
       "real_leads": 147,
-      "fact_cpl": 14366.7,
+      "fact_cpl": 14367.21,
       "roas": null
     },
     "breakdown": [
@@ -35412,15 +35412,15 @@
         "ad_or_query": "17085710335"
       },
       {
-        "cost": 46388.27,
-        "impressions": 211903,
-        "clicks": 5095,
+        "cost": 46418.7,
+        "impressions": 211908,
+        "clicks": 5096,
         "ctr": 2.4,
-        "cpc": 9.1,
+        "cpc": 9.11,
         "direct_conversions": 4591.0,
         "revenue": null,
         "real_leads": 4,
-        "fact_cpl": 11597.07,
+        "fact_cpl": 11604.68,
         "roas": null,
         "direction": "Тест РСЯ Свадебные банкеты",
         "campaign_id": "700792084",
@@ -35507,15 +35507,15 @@
         "ad_or_query": "1915822986185365516"
       },
       {
-        "cost": 39841.35,
-        "impressions": 264592,
-        "clicks": 2860,
+        "cost": 39884.76,
+        "impressions": 264599,
+        "clicks": 2861,
         "ctr": 1.08,
-        "cpc": 13.93,
+        "cpc": 13.94,
         "direct_conversions": 38.0,
         "revenue": null,
         "real_leads": 3,
-        "fact_cpl": 13280.45,
+        "fact_cpl": 13294.92,
         "roas": null,
         "direction": "Тест РСЯ Корпоративы",
         "campaign_id": "700792082",
@@ -35831,7 +35831,7 @@
       },
       {
         "cost": 14003.03,
-        "impressions": 55503,
+        "impressions": 55504,
         "clicks": 1115,
         "ctr": 2.01,
         "cpc": 12.56,
@@ -38833,11 +38833,11 @@
       },
       {
         "cost": 1830.0,
-        "impressions": 2483,
-        "clicks": 60,
-        "ctr": 2.42,
-        "cpc": 30.5,
-        "direct_conversions": 58.0,
+        "impressions": 2487,
+        "clicks": 61,
+        "ctr": 2.45,
+        "cpc": 30.0,
+        "direct_conversions": 59.0,
         "revenue": null,
         "real_leads": null,
         "fact_cpl": null,
@@ -44838,9 +44838,9 @@
     ],
     "linked_spend": {
       "row_count": 76,
-      "cost": 1364024.25,
+      "cost": 1364098.09,
       "leads": 144,
-      "cpl": 9472.39,
+      "cpl": 9472.9,
       "rows": [
         {
           "cost": 356352.58,
@@ -44919,15 +44919,15 @@
           "ad_or_query": "17085710335"
         },
         {
-          "cost": 46388.27,
-          "impressions": 211903,
-          "clicks": 5095,
+          "cost": 46418.7,
+          "impressions": 211908,
+          "clicks": 5096,
           "ctr": 2.4,
-          "cpc": 9.1,
+          "cpc": 9.11,
           "direct_conversions": 4591.0,
           "revenue": null,
           "real_leads": 4,
-          "fact_cpl": 11597.07,
+          "fact_cpl": 11604.68,
           "roas": null,
           "direction": "Тест РСЯ Свадебные банкеты",
           "campaign_id": "700792084",
@@ -45014,15 +45014,15 @@
           "ad_or_query": "1915822986185365516"
         },
         {
-          "cost": 39841.35,
-          "impressions": 264592,
-          "clicks": 2860,
+          "cost": 39884.76,
+          "impressions": 264599,
+          "clicks": 2861,
           "ctr": 1.08,
-          "cpc": 13.93,
+          "cpc": 13.94,
           "direct_conversions": 38.0,
           "revenue": null,
           "real_leads": 3,
-          "fact_cpl": 13280.45,
+          "fact_cpl": 13294.92,
           "roas": null,
           "direction": "Тест РСЯ Корпоративы",
           "campaign_id": "700792082",
@@ -45262,7 +45262,7 @@
         },
         {
           "cost": 14003.03,
-          "impressions": 55503,
+          "impressions": 55504,
           "clicks": 1115,
           "ctr": 2.01,
           "cpc": 12.56,
@@ -45520,9 +45520,9 @@
           "campaign": "Тест РСЯ банкет"
         },
         {
-          "cost": 379697.84,
-          "impressions": 2162376,
-          "clicks": 29210,
+          "cost": 379741.25,
+          "impressions": 2162384,
+          "clicks": 29211,
           "ctr": 1.35,
           "cpc": 13.0,
           "direct_conversions": 333.0,
@@ -45562,9 +45562,9 @@
           "campaign": "Поиск Банкеты"
         },
         {
-          "cost": 208506.81,
-          "impressions": 1242847,
-          "clicks": 19160,
+          "cost": 208537.24,
+          "impressions": 1242852,
+          "clicks": 19161,
           "ctr": 1.54,
           "cpc": 10.88,
           "direct_conversions": 17440.0,
@@ -45647,10 +45647,10 @@
         },
         {
           "cost": 5490.0,
-          "impressions": 159,
-          "clicks": 16,
-          "ctr": 10.06,
-          "cpc": 343.12,
+          "impressions": 161,
+          "clicks": 17,
+          "ctr": 10.56,
+          "cpc": 322.94,
           "direct_conversions": 5.0,
           "revenue": null,
           "real_leads": 0,
@@ -45661,11 +45661,11 @@
         },
         {
           "cost": 1830.0,
-          "impressions": 5205,
-          "clicks": 100,
-          "ctr": 1.92,
-          "cpc": 18.3,
-          "direct_conversions": 107.0,
+          "impressions": 5212,
+          "clicks": 101,
+          "ctr": 1.94,
+          "cpc": 18.12,
+          "direct_conversions": 108.0,
           "revenue": null,
           "real_leads": 0,
           "fact_cpl": null,
@@ -45723,7 +45723,7 @@
         },
         {
           "cost": 63971.92,
-          "impressions": 344955,
+          "impressions": 344956,
           "clicks": 4780,
           "ctr": 1.39,
           "cpc": 13.38,
@@ -45818,11 +45818,11 @@
           "group": "корпоративный новый год"
         },
         {
-          "cost": 47815.23,
-          "impressions": 218117,
-          "clicks": 5557,
+          "cost": 47845.66,
+          "impressions": 218122,
+          "clicks": 5558,
           "ctr": 2.55,
-          "cpc": 8.6,
+          "cpc": 8.61,
           "direct_conversions": 5093.0,
           "revenue": null,
           "real_leads": 0,
@@ -45850,11 +45850,11 @@
           "group": "банкетные залы"
         },
         {
-          "cost": 39841.35,
-          "impressions": 264592,
-          "clicks": 2860,
+          "cost": 39884.76,
+          "impressions": 264599,
+          "clicks": 2861,
           "ctr": 1.08,
-          "cpc": 13.93,
+          "cpc": 13.94,
           "direct_conversions": 38.0,
           "revenue": null,
           "real_leads": 0,
@@ -48123,11 +48123,11 @@
         },
         {
           "cost": 1830.0,
-          "impressions": 5205,
-          "clicks": 100,
-          "ctr": 1.92,
-          "cpc": 18.3,
-          "direct_conversions": 107.0,
+          "impressions": 5212,
+          "clicks": 101,
+          "ctr": 1.94,
+          "cpc": 18.12,
+          "direct_conversions": 108.0,
           "revenue": null,
           "real_leads": 0,
           "fact_cpl": null,
@@ -54088,6 +54088,38 @@
           "campaign_id": "715589369",
           "campaign": "Поиск Корпоративы (ОЗК)",
           "group": "проведение корпоративных мероприятий москва"
+        },
+        {
+          "cost": null,
+          "impressions": 1,
+          "clicks": null,
+          "ctr": 0.0,
+          "cpc": null,
+          "direct_conversions": null,
+          "revenue": null,
+          "real_leads": 0,
+          "fact_cpl": null,
+          "roas": null,
+          "group_id": "5817697364",
+          "campaign_id": "715589369",
+          "campaign": "Поиск Корпоративы (ОЗК)",
+          "group": "мероприятия новогодний корпоратив"
+        },
+        {
+          "cost": null,
+          "impressions": 1,
+          "clicks": 1,
+          "ctr": 100.0,
+          "cpc": 0.0,
+          "direct_conversions": null,
+          "revenue": null,
+          "real_leads": 0,
+          "fact_cpl": null,
+          "roas": null,
+          "group_id": "5817697456",
+          "campaign_id": "715589369",
+          "campaign": "Поиск Корпоративы (ОЗК)",
+          "group": "площадка для новогоднего корпоратива"
         }
       ],
       "ads": [
@@ -54160,15 +54192,15 @@
           "group": "корпоратив на 200 челоек"
         },
         {
-          "cost": 46388.27,
-          "impressions": 211903,
-          "clicks": 5095,
+          "cost": 46418.7,
+          "impressions": 211908,
+          "clicks": 5096,
           "ctr": 2.4,
-          "cpc": 9.1,
+          "cpc": 9.11,
           "direct_conversions": 4591.0,
           "revenue": null,
           "real_leads": 4,
-          "fact_cpl": 11597.07,
+          "fact_cpl": 11604.68,
           "roas": null,
           "ad_id": "17085710558",
           "campaign_id": "700792084",
@@ -54245,15 +54277,15 @@
           "group": "банкетные залы"
         },
         {
-          "cost": 39841.35,
-          "impressions": 264592,
-          "clicks": 2860,
+          "cost": 39884.76,
+          "impressions": 264599,
+          "clicks": 2861,
           "ctr": 1.08,
-          "cpc": 13.93,
+          "cpc": 13.94,
           "direct_conversions": 38.0,
           "revenue": null,
           "real_leads": 3,
-          "fact_cpl": 13280.45,
+          "fact_cpl": 13294.92,
           "roas": null,
           "ad_id": "17085710321",
           "campaign_id": "700792082",
@@ -54535,7 +54567,7 @@
         },
         {
           "cost": 14003.03,
-          "impressions": 55503,
+          "impressions": 55504,
           "clicks": 1115,
           "ctr": 2.01,
           "cpc": 12.56,
@@ -57221,11 +57253,11 @@
         },
         {
           "cost": 1830.0,
-          "impressions": 2483,
-          "clicks": 60,
-          "ctr": 2.42,
-          "cpc": 30.5,
-          "direct_conversions": 58.0,
+          "impressions": 2487,
+          "clicks": 61,
+          "ctr": 2.45,
+          "cpc": 30.0,
+          "direct_conversions": 59.0,
           "revenue": null,
           "real_leads": 0,
           "fact_cpl": null,
@@ -66877,7 +66909,7 @@
         },
         {
           "cost": null,
-          "impressions": 524,
+          "impressions": 527,
           "clicks": null,
           "ctr": 0.0,
           "cpc": null,
@@ -72297,6 +72329,40 @@
           "campaign": "Поиск Корпоративы (ОЗК)",
           "group_id": "5817697415",
           "group": "проведение корпоративных мероприятий москва"
+        },
+        {
+          "cost": null,
+          "impressions": 1,
+          "clicks": null,
+          "ctr": 0.0,
+          "cpc": null,
+          "direct_conversions": null,
+          "revenue": null,
+          "real_leads": 0,
+          "fact_cpl": null,
+          "roas": null,
+          "ad_id": "1925509958503689546",
+          "campaign_id": "715589369",
+          "campaign": "Поиск Корпоративы (ОЗК)",
+          "group_id": "5817697364",
+          "group": "мероприятия новогодний корпоратив"
+        },
+        {
+          "cost": null,
+          "impressions": 1,
+          "clicks": 1,
+          "ctr": 100.0,
+          "cpc": 0.0,
+          "direct_conversions": null,
+          "revenue": null,
+          "real_leads": 0,
+          "fact_cpl": null,
+          "roas": null,
+          "ad_id": "1925509958503689822",
+          "campaign_id": "715589369",
+          "campaign": "Поиск Корпоративы (ОЗК)",
+          "group_id": "5817697456",
+          "group": "площадка для новогоднего корпоратива"
         }
       ]
     }
