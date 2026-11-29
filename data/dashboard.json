@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T08:41:36+00:00",
+  "generated_at": "2026-11-29T17:44:39+00:00",
   "project": "advertising-control-pages",
   "client_login": "e-20027205",
   "data_sources": {
@@ -8,8 +8,8 @@
       "status": "ok",
       "message": "Yandex Direct report downloaded.",
       "http_status": 200,
-      "request_id": "5874411070136196739",
-      "updated_at": "2026-11-29T08:41:26+00:00",
+      "request_id": "8835224118851922948",
+      "updated_at": "2026-11-29T17:44:31+00:00",
       "report_type": "AD_PERFORMANCE_REPORT",
       "date_range": "2026-09-05..2026-11-29"
     },
@@ -17,15 +17,15 @@
       "status": "ok",
       "message": "Lead Control JSON loaded.",
       "url": "https://alex19011901.github.io/lead-control-pages/dashboard_view.json",
-      "snapshot_at": "2026-11-28T20:47:45+03:00",
-      "snapshot_generated_at": "2026-11-29T05:31:07Z"
+      "snapshot_at": "2026-11-29T14:34:40+03:00",
+      "snapshot_generated_at": "2026-11-29T14:04:27Z"
     },
     "lead_attribution": {
       "status": "ok",
       "message": "Lead Control advertising export loaded.",
       "url": "https://raw.githubusercontent.com/Alex19011901/lead-control-pages/main/runtime-data/advertising_leads.json",
       "start_date": "2026-09-05",
-      "lead_count": 726,
+      "lead_count": 728,
       "metrika_attribution_map": {
         "status": "ok",
         "source": "remote_legacy",
@@ -35,31 +35,31 @@
         "attribution": "AUTOMATIC",
         "target_attribution": "AUTOMATIC",
         "date1": "2026-09-05",
-        "date2": "2026-11-27",
-        "mapped_rows": 124250,
-        "rows_with_client_id": 128938,
+        "date2": "2026-11-28",
+        "mapped_rows": 125794,
+        "rows_with_client_id": 130518,
         "visits_total": null,
-        "hits_total": 460986,
-        "submit_events_total": 614,
+        "hits_total": 465314,
+        "submit_events_total": 616,
         "submit_events_available": true
       },
       "metrika_client_session_matches": 11,
       "metrika_exact_utm_campaign_mappings": 0,
       "metrika_attribution_diagnostics": {
-        "leads_total": 726,
+        "leads_total": 728,
         "leads_with_metrika_client_id": 147,
-        "metrika_clients_in_map": 84453,
-        "metrika_rows": 124250,
-        "metrika_submit_events": 614,
+        "metrika_clients_in_map": 85720,
+        "metrika_rows": 125794,
+        "metrika_submit_events": 616,
         "metrika_submit_events_available": true,
         "matched": 11,
-        "unmatched": 715,
+        "unmatched": 717,
         "method_counts": {
           "callibri_phone_time_match": 44,
           "callibri_url_ids": 92,
           "client_id_not_in_metrika_map": 64,
           "metrika_tilda_submit_visit_exact": 11,
-          "no_client_id": 504,
+          "no_client_id": 506,
           "tilda_ambiguous_submit_events": 10,
           "tilda_submit_visit_not_in_metrika_map": 1
         },
@@ -133,32 +133,52 @@
           ]
         },
         "hostess_calls": {
-          "total": 448,
+          "total": 450,
           "with_ad_ids": 44,
-          "without_ad_ids": 404,
+          "without_ad_ids": 406,
           "with_callibri": 44,
-          "callibri_phone_not_found": 395,
+          "callibri_phone_not_found": 397,
           "callibri_ambiguous": 6,
           "match_status_counts": {
             "ambiguous_callibri_calls": 6,
             "matched": 44,
             "nearest_call_outside_window": 2,
-            "no_callibri_phone_match": 395,
+            "no_callibri_phone_match": 397,
             "no_phone_or_time": 1
           },
           "today": {
-            "total": 0,
+            "total": 2,
             "with_ad_ids": 0,
-            "without_ad_ids": 0,
+            "without_ad_ids": 2,
             "with_callibri": 0
           },
           "last_7_days": {
-            "total": 26,
+            "total": 24,
             "with_ad_ids": 4,
-            "without_ad_ids": 22,
+            "without_ad_ids": 20,
             "with_callibri": 4
           },
           "latest": [
+            {
+              "lead_id": "4df2c6692722fe7c",
+              "created_at": "2026-11-29T14:34:40+03:00",
+              "source": "Заявки хост",
+              "has_ad_ids": false,
+              "advertising_id_source": "",
+              "attribution_method": "no_client_id",
+              "callibri_match_status": "no_callibri_phone_match",
+              "callibri_candidate_count": null
+            },
+            {
+              "lead_id": "1a5afb4728f80464",
+              "created_at": "2026-11-29T14:18:04+03:00",
+              "source": "Заявки хост",
+              "has_ad_ids": false,
+              "advertising_id_source": "",
+              "attribution_method": "no_client_id",
+              "callibri_match_status": "no_callibri_phone_match",
+              "callibri_candidate_count": null
+            },
             {
               "lead_id": "c265bc0847a22e3f",
               "created_at": "2026-11-28T13:40:47+03:00",
@@ -188,26 +208,6 @@
               "attribution_method": "no_client_id",
               "callibri_match_status": "no_callibri_phone_match",
               "callibri_candidate_count": null
-            },
-            {
-              "lead_id": "335895f1afb5960d",
-              "created_at": "2026-11-27T16:49:16+03:00",
-              "source": "Заявки хост",
-              "has_ad_ids": false,
-              "advertising_id_source": "",
-              "attribution_method": "no_client_id",
-              "callibri_match_status": "no_callibri_phone_match",
-              "callibri_candidate_count": null
-            },
-            {
-              "lead_id": "cae3fcf9ab70700a",
-              "created_at": "2026-11-27T12:40:57+03:00",
-              "source": "Заявки хост",
-              "has_ad_ids": true,
-              "advertising_id_source": "callibri_phone_time_match",
-              "attribution_method": "callibri_phone_time_match",
-              "callibri_match_status": "matched",
-              "callibri_candidate_count": null
             }
           ]
         }
@@ -216,12 +216,12 @@
   },
   "kpi": {
     "cost": 713779.96,
-    "impressions": 1462572,
+    "impressions": 1463119,
     "clicks": 17022,
     "ctr": 1.16,
     "cpc": 41.93,
-    "direct_conversions": 5090.0,
-    "real_leads": 199,
+    "direct_conversions": 5136.0,
+    "real_leads": 201,
     "attributed_leads": 47,
     "fact_cpl": 15186.81,
     "quality_leads": null,
@@ -235,12 +235,12 @@
       "end": "2026-11-29",
       "kpi": {
         "cost": 6351.94,
-        "impressions": 27752,
+        "impressions": 28299,
         "clicks": 319,
-        "ctr": 1.15,
+        "ctr": 1.13,
         "cpc": 19.91,
-        "direct_conversions": 196.0,
-        "real_leads": 0,
+        "direct_conversions": 242.0,
+        "real_leads": 2,
         "attributed_leads": 0,
         "fact_cpl": null,
         "quality_leads": null,
@@ -252,11 +252,11 @@
         "row_count": 44,
         "totals": {
           "cost": 6351.94,
-          "impressions": 27752,
+          "impressions": 28299,
           "clicks": 319,
-          "ctr": 1.15,
+          "ctr": 1.13,
           "cpc": 19.91,
-          "direct_conversions": 196.0,
+          "direct_conversions": 242.0,
           "revenue": null,
           "real_leads": 0,
           "fact_cpl": null,
@@ -265,11 +265,11 @@
         "breakdown": [
           {
             "cost": 2606.72,
-            "impressions": 10770,
+            "impressions": 11059,
             "clicks": 169,
-            "ctr": 1.57,
+            "ctr": 1.53,
             "cpc": 15.42,
-            "direct_conversions": 183.0,
+            "direct_conversions": 228.0,
             "revenue": null,
             "real_leads": null,
             "fact_cpl": null,
@@ -284,9 +284,9 @@
           },
           {
             "cost": 2126.42,
-            "impressions": 10955,
+            "impressions": 11077,
             "clicks": 111,
-            "ctr": 1.01,
+            "ctr": 1.0,
             "cpc": 19.16,
             "direct_conversions": 2.0,
             "revenue": null,
@@ -303,9 +303,9 @@
           },
           {
             "cost": 1597.93,
-            "impressions": 5625,
+            "impressions": 5758,
             "clicks": 29,
-            "ctr": 0.52,
+            "ctr": 0.5,
             "cpc": 55.1,
             "direct_conversions": 4.0,
             "revenue": null,
@@ -322,9 +322,9 @@
           },
           {
             "cost": 16.44,
-            "impressions": 123,
+            "impressions": 125,
             "clicks": 1,
-            "ctr": 0.81,
+            "ctr": 0.8,
             "cpc": 16.44,
             "direct_conversions": null,
             "revenue": null,
@@ -345,7 +345,7 @@
             "clicks": 4,
             "ctr": 80.0,
             "cpc": 1.11,
-            "direct_conversions": 3.0,
+            "direct_conversions": 4.0,
             "revenue": null,
             "real_leads": null,
             "fact_cpl": null,
@@ -664,7 +664,7 @@
           },
           {
             "cost": null,
-            "impressions": 67,
+            "impressions": 68,
             "clicks": null,
             "ctr": 0.0,
             "cpc": null,
@@ -1108,10 +1108,10 @@
           "rows": []
         },
         "summary": {
-          "total": 0,
+          "total": 2,
           "with_yclid": 0,
           "exact_id_matches_available": 0,
-          "unmatched": 0,
+          "unmatched": 2,
           "by_campaign": {},
           "by_group": {},
           "by_ad": {}
@@ -1119,15 +1119,15 @@
       },
       "lead_attribution": {
         "summary": {
-          "total": 0,
+          "total": 2,
           "with_yclid": 0,
           "exact_id_matches_available": 0,
-          "unmatched": 0,
+          "unmatched": 2,
           "by_campaign": {},
           "by_group": {},
           "by_ad": {}
         },
-        "lead_count": 0
+        "lead_count": 2
       }
     },
     "yesterday": {
@@ -2610,12 +2610,12 @@
       "end": "2026-11-29",
       "kpi": {
         "cost": 171442.49,
-        "impressions": 326854,
+        "impressions": 327401,
         "clicks": 3251,
         "ctr": 0.99,
         "cpc": 52.74,
-        "direct_conversions": 960.0,
-        "real_leads": 46,
+        "direct_conversions": 1006.0,
+        "real_leads": 48,
         "attributed_leads": 14,
         "fact_cpl": 12245.89,
         "quality_leads": null,
@@ -2627,11 +2627,11 @@
         "row_count": 1299,
         "totals": {
           "cost": 171442.49,
-          "impressions": 326854,
+          "impressions": 327401,
           "clicks": 3251,
           "ctr": 0.99,
           "cpc": 52.74,
-          "direct_conversions": 960.0,
+          "direct_conversions": 1006.0,
           "revenue": null,
           "real_leads": 14,
           "fact_cpl": 12245.89,
@@ -2640,7 +2640,7 @@
         "breakdown": [
           {
             "cost": 35194.78,
-            "impressions": 118008,
+            "impressions": 118141,
             "clicks": 495,
             "ctr": 0.42,
             "cpc": 71.1,
@@ -2659,9 +2659,9 @@
           },
           {
             "cost": 18879.94,
-            "impressions": 69450,
+            "impressions": 69572,
             "clicks": 1297,
-            "ctr": 1.87,
+            "ctr": 1.86,
             "cpc": 14.56,
             "direct_conversions": 22.0,
             "revenue": null,
@@ -2678,11 +2678,11 @@
           },
           {
             "cost": 8011.95,
-            "impressions": 27244,
+            "impressions": 27533,
             "clicks": 436,
-            "ctr": 1.6,
+            "ctr": 1.58,
             "cpc": 18.38,
-            "direct_conversions": 409.0,
+            "direct_conversions": 454.0,
             "revenue": null,
             "real_leads": null,
             "fact_cpl": null,
@@ -2716,7 +2716,7 @@
           },
           {
             "cost": 7317.23,
-            "impressions": 43493,
+            "impressions": 43495,
             "clicks": 96,
             "ctr": 0.22,
             "cpc": 76.22,
@@ -3499,7 +3499,7 @@
             "clicks": 108,
             "ctr": 2.75,
             "cpc": 7.66,
-            "direct_conversions": 131.0,
+            "direct_conversions": 132.0,
             "revenue": null,
             "real_leads": 1,
             "fact_cpl": 827.29,
@@ -3799,7 +3799,7 @@
           },
           {
             "cost": 589.51,
-            "impressions": 5436,
+            "impressions": 5437,
             "clicks": 12,
             "ctr": 0.22,
             "cpc": 49.13,
@@ -11577,7 +11577,7 @@
           "rows": [
             {
               "cost": 35194.78,
-              "impressions": 118008,
+              "impressions": 118141,
               "clicks": 495,
               "ctr": 0.42,
               "cpc": 71.1,
@@ -11596,9 +11596,9 @@
             },
             {
               "cost": 18879.94,
-              "impressions": 69450,
+              "impressions": 69572,
               "clicks": 1297,
-              "ctr": 1.87,
+              "ctr": 1.86,
               "cpc": 14.56,
               "direct_conversions": 22.0,
               "revenue": null,
@@ -11695,7 +11695,7 @@
               "clicks": 108,
               "ctr": 2.75,
               "cpc": 7.66,
-              "direct_conversions": 131.0,
+              "direct_conversions": 132.0,
               "revenue": null,
               "real_leads": 1,
               "fact_cpl": 827.29,
@@ -11806,10 +11806,10 @@
           ]
         },
         "summary": {
-          "total": 46,
+          "total": 48,
           "with_yclid": 9,
           "exact_id_matches_available": 14,
-          "unmatched": 32,
+          "unmatched": 34,
           "by_campaign": {},
           "by_group": {},
           "by_ad": {
@@ -11830,10 +11830,10 @@
       },
       "lead_attribution": {
         "summary": {
-          "total": 46,
+          "total": 48,
           "with_yclid": 9,
           "exact_id_matches_available": 14,
-          "unmatched": 32,
+          "unmatched": 34,
           "by_campaign": {},
           "by_group": {},
           "by_ad": {
@@ -11851,7 +11851,7 @@
             "1925509958503689700": 1
           }
         },
-        "lead_count": 46
+        "lead_count": 48
       }
     },
     "30": {
@@ -11859,12 +11859,12 @@
       "end": "2026-11-29",
       "kpi": {
         "cost": 713779.96,
-        "impressions": 1462572,
+        "impressions": 1463119,
         "clicks": 17022,
         "ctr": 1.16,
         "cpc": 41.93,
-        "direct_conversions": 5090.0,
-        "real_leads": 199,
+        "direct_conversions": 5136.0,
+        "real_leads": 201,
         "attributed_leads": 47,
         "fact_cpl": 15186.81,
         "quality_leads": null,
@@ -11876,11 +11876,11 @@
         "row_count": 5994,
         "totals": {
           "cost": 713779.96,
-          "impressions": 1462572,
+          "impressions": 1463119,
           "clicks": 17022,
           "ctr": 1.16,
           "cpc": 41.93,
-          "direct_conversions": 5090.0,
+          "direct_conversions": 5136.0,
           "revenue": null,
           "real_leads": 47,
           "fact_cpl": 15186.81,
@@ -11889,7 +11889,7 @@
         "breakdown": [
           {
             "cost": 153757.76,
-            "impressions": 586653,
+            "impressions": 586786,
             "clicks": 2957,
             "ctr": 0.5,
             "cpc": 52.0,
@@ -11908,7 +11908,7 @@
           },
           {
             "cost": 39654.28,
-            "impressions": 173449,
+            "impressions": 173451,
             "clicks": 1032,
             "ctr": 0.59,
             "cpc": 38.42,
@@ -11927,11 +11927,11 @@
           },
           {
             "cost": 36993.26,
-            "impressions": 142113,
+            "impressions": 142402,
             "clicks": 3519,
-            "ctr": 2.48,
+            "ctr": 2.47,
             "cpc": 10.51,
-            "direct_conversions": 3219.0,
+            "direct_conversions": 3264.0,
             "revenue": null,
             "real_leads": 3,
             "fact_cpl": 12331.09,
@@ -11946,7 +11946,7 @@
           },
           {
             "cost": 25076.99,
-            "impressions": 93934,
+            "impressions": 94056,
             "clicks": 1662,
             "ctr": 1.77,
             "cpc": 15.09,
@@ -12079,7 +12079,7 @@
           },
           {
             "cost": 8081.97,
-            "impressions": 63044,
+            "impressions": 63045,
             "clicks": 501,
             "ctr": 0.79,
             "cpc": 16.13,
@@ -13318,7 +13318,7 @@
             "clicks": 223,
             "ctr": 3.21,
             "cpc": 8.3,
-            "direct_conversions": 269.0,
+            "direct_conversions": 270.0,
             "revenue": null,
             "real_leads": 1,
             "fact_cpl": 1850.78,
@@ -21396,7 +21396,7 @@
           "rows": [
             {
               "cost": 153757.76,
-              "impressions": 586653,
+              "impressions": 586786,
               "clicks": 2957,
               "ctr": 0.5,
               "cpc": 52.0,
@@ -21415,11 +21415,11 @@
             },
             {
               "cost": 36993.26,
-              "impressions": 142113,
+              "impressions": 142402,
               "clicks": 3519,
-              "ctr": 2.48,
+              "ctr": 2.47,
               "cpc": 10.51,
-              "direct_conversions": 3219.0,
+              "direct_conversions": 3264.0,
               "revenue": null,
               "real_leads": 3,
               "fact_cpl": 12331.09,
@@ -21434,7 +21434,7 @@
             },
             {
               "cost": 25076.99,
-              "impressions": 93934,
+              "impressions": 94056,
               "clicks": 1662,
               "ctr": 1.77,
               "cpc": 15.09,
@@ -21510,7 +21510,7 @@
             },
             {
               "cost": 8081.97,
-              "impressions": 63044,
+              "impressions": 63045,
               "clicks": 501,
               "ctr": 0.79,
               "cpc": 16.13,
@@ -21723,7 +21723,7 @@
               "clicks": 223,
               "ctr": 3.21,
               "cpc": 8.3,
-              "direct_conversions": 269.0,
+              "direct_conversions": 270.0,
               "revenue": null,
               "real_leads": 1,
               "fact_cpl": 1850.78,
@@ -21948,10 +21948,10 @@
           ]
         },
         "summary": {
-          "total": 199,
+          "total": 201,
           "with_yclid": 28,
           "exact_id_matches_available": 47,
-          "unmatched": 152,
+          "unmatched": 154,
           "by_campaign": {},
           "by_group": {},
           "by_ad": {
@@ -21991,10 +21991,10 @@
       },
       "lead_attribution": {
         "summary": {
-          "total": 199,
+          "total": 201,
           "with_yclid": 28,
           "exact_id_matches_available": 47,
-          "unmatched": 152,
+          "unmatched": 154,
           "by_campaign": {},
           "by_group": {},
           "by_ad": {
@@ -22031,52 +22031,52 @@
             "1925509958503689700": 1
           }
         },
-        "lead_count": 199
+        "lead_count": 201
       }
     },
     "all": {
       "start": "2026-07-01",
-      "end": "2026-11-28",
+      "end": "2026-11-29",
       "kpi": {
-        "cost": 2111905.49,
-        "impressions": 6046972,
-        "clicks": 79558,
-        "ctr": 1.32,
-        "cpc": 26.55,
-        "direct_conversions": 20341.0,
-        "real_leads": 1202,
+        "cost": 2118257.43,
+        "impressions": 6075271,
+        "clicks": 79877,
+        "ctr": 1.31,
+        "cpc": 26.52,
+        "direct_conversions": 20583.0,
+        "real_leads": 1204,
         "attributed_leads": 147,
-        "fact_cpl": 14366.7,
+        "fact_cpl": 14409.91,
         "quality_leads": null,
         "quality_cpl": null,
         "sales_result": null,
         "roas": null
       },
       "direct": {
-        "row_count": 19102,
+        "row_count": 19146,
         "totals": {
-          "cost": 2111905.49,
-          "impressions": 6046972,
-          "clicks": 79558,
-          "ctr": 1.32,
-          "cpc": 26.55,
-          "direct_conversions": 20341.0,
+          "cost": 2118257.43,
+          "impressions": 6075271,
+          "clicks": 79877,
+          "ctr": 1.31,
+          "cpc": 26.52,
+          "direct_conversions": 20583.0,
           "revenue": null,
           "real_leads": 147,
-          "fact_cpl": 14366.7,
+          "fact_cpl": 14409.91,
           "roas": null
         },
         "breakdown": [
           {
-            "cost": 356352.58,
-            "impressions": 1308870,
-            "clicks": 10454,
+            "cost": 357950.51,
+            "impressions": 1314628,
+            "clicks": 10483,
             "ctr": 0.8,
-            "cpc": 34.09,
-            "direct_conversions": 736.0,
+            "cpc": 34.15,
+            "direct_conversions": 740.0,
             "revenue": null,
             "real_leads": 20,
-            "fact_cpl": 17817.63,
+            "fact_cpl": 17897.53,
             "roas": null,
             "direction": "Тест РСЯ банкет",
             "campaign_id": "700792063",
@@ -22126,7 +22126,7 @@
           },
           {
             "cost": 53901.69,
-            "impressions": 255595,
+            "impressions": 255605,
             "clicks": 8570,
             "ctr": 3.35,
             "cpc": 6.29,
@@ -22144,15 +22144,15 @@
             "ad_or_query": "17085710335"
           },
           {
-            "cost": 46388.27,
-            "impressions": 211905,
-            "clicks": 5095,
-            "ctr": 2.4,
-            "cpc": 9.1,
-            "direct_conversions": 4591.0,
+            "cost": 48994.99,
+            "impressions": 222964,
+            "clicks": 5264,
+            "ctr": 2.36,
+            "cpc": 9.31,
+            "direct_conversions": 4819.0,
             "revenue": null,
             "real_leads": 4,
-            "fact_cpl": 11597.07,
+            "fact_cpl": 12248.75,
             "roas": null,
             "direction": "Тест РСЯ Свадебные банкеты",
             "campaign_id": "700792084",
@@ -22163,15 +22163,15 @@
             "ad_or_query": "17085710558"
           },
           {
-            "cost": 46327.98,
-            "impressions": 219668,
-            "clicks": 1229,
+            "cost": 46344.42,
+            "impressions": 219793,
+            "clicks": 1230,
             "ctr": 0.56,
-            "cpc": 37.7,
+            "cpc": 37.68,
             "direct_conversions": 22.0,
             "revenue": null,
             "real_leads": 1,
-            "fact_cpl": 46327.98,
+            "fact_cpl": 46344.42,
             "roas": null,
             "direction": "Тест РСЯ Корпоративы",
             "campaign_id": "700792082",
@@ -22183,7 +22183,7 @@
           },
           {
             "cost": 43152.3,
-            "impressions": 339463,
+            "impressions": 339493,
             "clicks": 2344,
             "ctr": 0.69,
             "cpc": 18.41,
@@ -22199,6 +22199,25 @@
             "group": "Банкеты",
             "ad_id": "17085709726",
             "ad_or_query": "17085709726"
+          },
+          {
+            "cost": 41967.77,
+            "impressions": 275673,
+            "clicks": 2971,
+            "ctr": 1.08,
+            "cpc": 14.13,
+            "direct_conversions": 40.0,
+            "revenue": null,
+            "real_leads": 3,
+            "fact_cpl": 13989.26,
+            "roas": null,
+            "direction": "Тест РСЯ Корпоративы",
+            "campaign_id": "700792082",
+            "campaign": "Тест РСЯ Корпоративы",
+            "group_id": "5598457308",
+            "group": "корпоратив в центре",
+            "ad_id": "17085710321",
+            "ad_or_query": "17085710321"
           },
           {
             "cost": 41543.71,
@@ -22239,25 +22258,6 @@
             "ad_or_query": "1915822986185365516"
           },
           {
-            "cost": 39841.35,
-            "impressions": 264596,
-            "clicks": 2860,
-            "ctr": 1.08,
-            "cpc": 13.93,
-            "direct_conversions": 38.0,
-            "revenue": null,
-            "real_leads": 3,
-            "fact_cpl": 13280.45,
-            "roas": null,
-            "direction": "Тест РСЯ Корпоративы",
-            "campaign_id": "700792082",
-            "campaign": "Тест РСЯ Корпоративы",
-            "group_id": "5598457308",
-            "group": "корпоратив в центре",
-            "ad_id": "17085710321",
-            "ad_or_query": "17085710321"
-          },
-          {
             "cost": 37003.46,
             "impressions": 629,
             "clicks": 75,
@@ -22278,7 +22278,7 @@
           },
           {
             "cost": 36562.24,
-            "impressions": 186304,
+            "impressions": 186305,
             "clicks": 3922,
             "ctr": 2.11,
             "cpc": 9.32,
@@ -22297,7 +22297,7 @@
           },
           {
             "cost": 33384.75,
-            "impressions": 208778,
+            "impressions": 208788,
             "clicks": 2142,
             "ctr": 1.03,
             "cpc": 15.59,
@@ -22354,7 +22354,7 @@
           },
           {
             "cost": 19410.84,
-            "impressions": 107115,
+            "impressions": 107131,
             "clicks": 1774,
             "ctr": 1.66,
             "cpc": 10.94,
@@ -22449,7 +22449,7 @@
           },
           {
             "cost": 16359.52,
-            "impressions": 73577,
+            "impressions": 73581,
             "clicks": 893,
             "ctr": 1.21,
             "cpc": 18.32,
@@ -22525,9 +22525,9 @@
           },
           {
             "cost": 15065.36,
-            "impressions": 543,
+            "impressions": 544,
             "clicks": 26,
-            "ctr": 4.79,
+            "ctr": 4.78,
             "cpc": 579.44,
             "direct_conversions": 8.0,
             "revenue": null,
@@ -22544,9 +22544,9 @@
           },
           {
             "cost": 14220.09,
-            "impressions": 119383,
+            "impressions": 119451,
             "clicks": 866,
-            "ctr": 0.73,
+            "ctr": 0.72,
             "cpc": 16.42,
             "direct_conversions": 5.0,
             "revenue": null,
@@ -22562,8 +22562,27 @@
             "ad_or_query": "17085710334"
           },
           {
+            "cost": 14004.03,
+            "impressions": 60860,
+            "clicks": 1724,
+            "ctr": 2.83,
+            "cpc": 8.12,
+            "direct_conversions": 1664.0,
+            "revenue": null,
+            "real_leads": 2,
+            "fact_cpl": 7002.01,
+            "roas": null,
+            "direction": "Тест РСЯ Свадебные банкеты",
+            "campaign_id": "700792084",
+            "campaign": "Тест РСЯ Свадебные банкеты",
+            "group_id": "5598457360",
+            "group": "ресторан для свадьбы",
+            "ad_id": "17085710564",
+            "ad_or_query": "17085710564"
+          },
+          {
             "cost": 14003.03,
-            "impressions": 55504,
+            "impressions": 55510,
             "clicks": 1115,
             "ctr": 2.01,
             "cpc": 12.56,
@@ -22579,25 +22598,6 @@
             "group": "корпоратив 30",
             "ad_id": "17085710361",
             "ad_or_query": "17085710361"
-          },
-          {
-            "cost": 13999.6,
-            "impressions": 60855,
-            "clicks": 1720,
-            "ctr": 2.83,
-            "cpc": 8.14,
-            "direct_conversions": 1660.0,
-            "revenue": null,
-            "real_leads": 2,
-            "fact_cpl": 6999.8,
-            "roas": null,
-            "direction": "Тест РСЯ Свадебные банкеты",
-            "campaign_id": "700792084",
-            "campaign": "Тест РСЯ Свадебные банкеты",
-            "group_id": "5598457360",
-            "group": "ресторан для свадьбы",
-            "ad_id": "17085710564",
-            "ad_or_query": "17085710564"
           },
           {
             "cost": 13695.24,
@@ -22620,7 +22620,7 @@
           },
           {
             "cost": 13571.81,
-            "impressions": 75364,
+            "impressions": 75370,
             "clicks": 455,
             "ctr": 0.6,
             "cpc": 29.83,
@@ -22772,9 +22772,9 @@
           },
           {
             "cost": 11908.96,
-            "impressions": 85840,
+            "impressions": 85844,
             "clicks": 382,
-            "ctr": 0.45,
+            "ctr": 0.44,
             "cpc": 31.18,
             "direct_conversions": 5.0,
             "revenue": null,
@@ -22791,9 +22791,9 @@
           },
           {
             "cost": 11822.12,
-            "impressions": 244,
+            "impressions": 245,
             "clicks": 25,
-            "ctr": 10.25,
+            "ctr": 10.2,
             "cpc": 472.88,
             "direct_conversions": 10.0,
             "revenue": null,
@@ -22867,7 +22867,7 @@
           },
           {
             "cost": 9827.34,
-            "impressions": 54277,
+            "impressions": 54278,
             "clicks": 281,
             "ctr": 0.52,
             "cpc": 34.97,
@@ -23057,7 +23057,7 @@
           },
           {
             "cost": 8425.18,
-            "impressions": 72448,
+            "impressions": 72453,
             "clicks": 748,
             "ctr": 1.03,
             "cpc": 11.26,
@@ -23095,7 +23095,7 @@
           },
           {
             "cost": 8225.37,
-            "impressions": 30020,
+            "impressions": 30024,
             "clicks": 837,
             "ctr": 2.79,
             "cpc": 9.83,
@@ -23152,7 +23152,7 @@
           },
           {
             "cost": 7960.04,
-            "impressions": 48663,
+            "impressions": 48669,
             "clicks": 318,
             "ctr": 0.65,
             "cpc": 25.03,
@@ -23190,7 +23190,7 @@
           },
           {
             "cost": 7679.6,
-            "impressions": 33313,
+            "impressions": 33315,
             "clicks": 429,
             "ctr": 1.29,
             "cpc": 17.9,
@@ -23266,7 +23266,7 @@
           },
           {
             "cost": 7301.14,
-            "impressions": 47697,
+            "impressions": 47702,
             "clicks": 713,
             "ctr": 1.49,
             "cpc": 10.24,
@@ -23361,7 +23361,7 @@
           },
           {
             "cost": 6593.2,
-            "impressions": 56592,
+            "impressions": 56605,
             "clicks": 737,
             "ctr": 1.3,
             "cpc": 8.95,
@@ -23589,7 +23589,7 @@
           },
           {
             "cost": 5220.04,
-            "impressions": 35003,
+            "impressions": 35007,
             "clicks": 222,
             "ctr": 0.63,
             "cpc": 23.51,
@@ -23608,7 +23608,7 @@
           },
           {
             "cost": 5192.61,
-            "impressions": 31360,
+            "impressions": 31362,
             "clicks": 294,
             "ctr": 0.94,
             "cpc": 17.66,
@@ -23988,7 +23988,7 @@
           },
           {
             "cost": 3941.69,
-            "impressions": 20905,
+            "impressions": 20914,
             "clicks": 152,
             "ctr": 0.73,
             "cpc": 25.93,
@@ -24653,7 +24653,7 @@
           },
           {
             "cost": 2747.49,
-            "impressions": 11606,
+            "impressions": 11608,
             "clicks": 244,
             "ctr": 2.1,
             "cpc": 11.26,
@@ -24900,7 +24900,7 @@
           },
           {
             "cost": 2333.73,
-            "impressions": 16073,
+            "impressions": 16078,
             "clicks": 45,
             "ctr": 0.28,
             "cpc": 51.86,
@@ -25565,11 +25565,11 @@
           },
           {
             "cost": 1830.0,
-            "impressions": 2483,
-            "clicks": 60,
-            "ctr": 2.42,
-            "cpc": 30.5,
-            "direct_conversions": 58.0,
+            "impressions": 2499,
+            "clicks": 61,
+            "ctr": 2.44,
+            "cpc": 30.0,
+            "direct_conversions": 59.0,
             "revenue": null,
             "real_leads": null,
             "fact_cpl": null,
@@ -26059,9 +26059,9 @@
           },
           {
             "cost": 1417.73,
-            "impressions": 10340,
+            "impressions": 10342,
             "clicks": 500,
-            "ctr": 4.84,
+            "ctr": 4.83,
             "cpc": 2.84,
             "direct_conversions": 504.0,
             "revenue": null,
@@ -26781,9 +26781,9 @@
           },
           {
             "cost": 1015.31,
-            "impressions": 16,
+            "impressions": 19,
             "clicks": 1,
-            "ctr": 6.25,
+            "ctr": 5.26,
             "cpc": 1015.31,
             "direct_conversions": null,
             "revenue": null,
@@ -28339,7 +28339,7 @@
           },
           {
             "cost": 538.04,
-            "impressions": 6820,
+            "impressions": 6821,
             "clicks": 14,
             "ctr": 0.21,
             "cpc": 38.43,
@@ -28434,9 +28434,9 @@
           },
           {
             "cost": 507.19,
-            "impressions": 2278,
+            "impressions": 2280,
             "clicks": 285,
-            "ctr": 12.51,
+            "ctr": 12.5,
             "cpc": 1.78,
             "direct_conversions": 313.0,
             "revenue": null,
@@ -30030,7 +30030,7 @@
           },
           {
             "cost": 233.84,
-            "impressions": 5816,
+            "impressions": 5817,
             "clicks": 16,
             "ctr": 0.28,
             "cpc": 14.61,
@@ -31246,11 +31246,11 @@
           },
           {
             "cost": null,
-            "impressions": 96,
-            "clicks": 26,
-            "ctr": 27.08,
+            "impressions": 98,
+            "clicks": 28,
+            "ctr": 28.57,
             "cpc": 0.0,
-            "direct_conversions": 37.0,
+            "direct_conversions": 39.0,
             "revenue": null,
             "real_leads": null,
             "fact_cpl": null,
@@ -31570,20 +31570,20 @@
         ],
         "linked_spend": {
           "row_count": 76,
-          "cost": 1364024.25,
+          "cost": 1370376.19,
           "leads": 144,
-          "cpl": 9472.39,
+          "cpl": 9516.5,
           "rows": [
             {
-              "cost": 356352.58,
-              "impressions": 1308870,
-              "clicks": 10454,
+              "cost": 357950.51,
+              "impressions": 1314628,
+              "clicks": 10483,
               "ctr": 0.8,
-              "cpc": 34.09,
-              "direct_conversions": 736.0,
+              "cpc": 34.15,
+              "direct_conversions": 740.0,
               "revenue": null,
               "real_leads": 20,
-              "fact_cpl": 17817.63,
+              "fact_cpl": 17897.53,
               "roas": null,
               "direction": "Тест РСЯ банкет",
               "campaign_id": "700792063",
@@ -31633,7 +31633,7 @@
             },
             {
               "cost": 53901.69,
-              "impressions": 255595,
+              "impressions": 255605,
               "clicks": 8570,
               "ctr": 3.35,
               "cpc": 6.29,
@@ -31651,15 +31651,15 @@
               "ad_or_query": "17085710335"
             },
             {
-              "cost": 46388.27,
-              "impressions": 211905,
-              "clicks": 5095,
-              "ctr": 2.4,
-              "cpc": 9.1,
-              "direct_conversions": 4591.0,
+              "cost": 48994.99,
+              "impressions": 222964,
+              "clicks": 5264,
+              "ctr": 2.36,
+              "cpc": 9.31,
+              "direct_conversions": 4819.0,
               "revenue": null,
               "real_leads": 4,
-              "fact_cpl": 11597.07,
+              "fact_cpl": 12248.75,
               "roas": null,
               "direction": "Тест РСЯ Свадебные банкеты",
               "campaign_id": "700792084",
@@ -31670,15 +31670,15 @@
               "ad_or_query": "17085710558"
             },
             {
-              "cost": 46327.98,
-              "impressions": 219668,
-              "clicks": 1229,
+              "cost": 46344.42,
+              "impressions": 219793,
+              "clicks": 1230,
               "ctr": 0.56,
-              "cpc": 37.7,
+              "cpc": 37.68,
               "direct_conversions": 22.0,
               "revenue": null,
               "real_leads": 1,
-              "fact_cpl": 46327.98,
+              "fact_cpl": 46344.42,
               "roas": null,
               "direction": "Тест РСЯ Корпоративы",
               "campaign_id": "700792082",
@@ -31690,7 +31690,7 @@
             },
             {
               "cost": 43152.3,
-              "impressions": 339463,
+              "impressions": 339493,
               "clicks": 2344,
               "ctr": 0.69,
               "cpc": 18.41,
@@ -31706,6 +31706,25 @@
               "group": "Банкеты",
               "ad_id": "17085709726",
               "ad_or_query": "17085709726"
+            },
+            {
+              "cost": 41967.77,
+              "impressions": 275673,
+              "clicks": 2971,
+              "ctr": 1.08,
+              "cpc": 14.13,
+              "direct_conversions": 40.0,
+              "revenue": null,
+              "real_leads": 3,
+              "fact_cpl": 13989.26,
+              "roas": null,
+              "direction": "Тест РСЯ Корпоративы",
+              "campaign_id": "700792082",
+              "campaign": "Тест РСЯ Корпоративы",
+              "group_id": "5598457308",
+              "group": "корпоратив в центре",
+              "ad_id": "17085710321",
+              "ad_or_query": "17085710321"
             },
             {
               "cost": 41543.71,
@@ -31746,25 +31765,6 @@
               "ad_or_query": "1915822986185365516"
             },
             {
-              "cost": 39841.35,
-              "impressions": 264596,
-              "clicks": 2860,
-              "ctr": 1.08,
-              "cpc": 13.93,
-              "direct_conversions": 38.0,
-              "revenue": null,
-              "real_leads": 3,
-              "fact_cpl": 13280.45,
-              "roas": null,
-              "direction": "Тест РСЯ Корпоративы",
-              "campaign_id": "700792082",
-              "campaign": "Тест РСЯ Корпоративы",
-              "group_id": "5598457308",
-              "group": "корпоратив в центре",
-              "ad_id": "17085710321",
-              "ad_or_query": "17085710321"
-            },
-            {
               "cost": 37003.46,
               "impressions": 629,
               "clicks": 75,
@@ -31785,7 +31785,7 @@
             },
             {
               "cost": 36562.24,
-              "impressions": 186304,
+              "impressions": 186305,
               "clicks": 3922,
               "ctr": 2.11,
               "cpc": 9.32,
@@ -31804,7 +31804,7 @@
             },
             {
               "cost": 33384.75,
-              "impressions": 208778,
+              "impressions": 208788,
               "clicks": 2142,
               "ctr": 1.03,
               "cpc": 15.59,
@@ -31842,7 +31842,7 @@
             },
             {
               "cost": 19410.84,
-              "impressions": 107115,
+              "impressions": 107131,
               "clicks": 1774,
               "ctr": 1.66,
               "cpc": 10.94,
@@ -31899,7 +31899,7 @@
             },
             {
               "cost": 16359.52,
-              "impressions": 73577,
+              "impressions": 73581,
               "clicks": 893,
               "ctr": 1.21,
               "cpc": 18.32,
@@ -31956,9 +31956,9 @@
             },
             {
               "cost": 15065.36,
-              "impressions": 543,
+              "impressions": 544,
               "clicks": 26,
-              "ctr": 4.79,
+              "ctr": 4.78,
               "cpc": 579.44,
               "direct_conversions": 8.0,
               "revenue": null,
@@ -31975,9 +31975,9 @@
             },
             {
               "cost": 14220.09,
-              "impressions": 119383,
+              "impressions": 119451,
               "clicks": 866,
-              "ctr": 0.73,
+              "ctr": 0.72,
               "cpc": 16.42,
               "direct_conversions": 5.0,
               "revenue": null,
@@ -31993,8 +31993,27 @@
               "ad_or_query": "17085710334"
             },
             {
+              "cost": 14004.03,
+              "impressions": 60860,
+              "clicks": 1724,
+              "ctr": 2.83,
+              "cpc": 8.12,
+              "direct_conversions": 1664.0,
+              "revenue": null,
+              "real_leads": 2,
+              "fact_cpl": 7002.01,
+              "roas": null,
+              "direction": "Тест РСЯ Свадебные банкеты",
+              "campaign_id": "700792084",
+              "campaign": "Тест РСЯ Свадебные банкеты",
+              "group_id": "5598457360",
+              "group": "ресторан для свадьбы",
+              "ad_id": "17085710564",
+              "ad_or_query": "17085710564"
+            },
+            {
               "cost": 14003.03,
-              "impressions": 55504,
+              "impressions": 55510,
               "clicks": 1115,
               "ctr": 2.01,
               "cpc": 12.56,
@@ -32010,25 +32029,6 @@
               "group": "корпоратив 30",
               "ad_id": "17085710361",
               "ad_or_query": "17085710361"
-            },
-            {
-              "cost": 13999.6,
-              "impressions": 60855,
-              "clicks": 1720,
-              "ctr": 2.83,
-              "cpc": 8.14,
-              "direct_conversions": 1660.0,
-              "revenue": null,
-              "real_leads": 2,
-              "fact_cpl": 6999.8,
-              "roas": null,
-              "direction": "Тест РСЯ Свадебные банкеты",
-              "campaign_id": "700792084",
-              "campaign": "Тест РСЯ Свадебные банкеты",
-              "group_id": "5598457360",
-              "group": "ресторан для свадьбы",
-              "ad_id": "17085710564",
-              "ad_or_query": "17085710564"
             },
             {
               "cost": 13695.24,
@@ -32051,7 +32051,7 @@
             },
             {
               "cost": 13571.81,
-              "impressions": 75364,
+              "impressions": 75370,
               "clicks": 455,
               "ctr": 0.6,
               "cpc": 29.83,
@@ -32147,10 +32147,10 @@
           ]
         },
         "summary": {
-          "total": 726,
+          "total": 728,
           "with_yclid": 78,
           "exact_id_matches_available": 147,
-          "unmatched": 579,
+          "unmatched": 581,
           "by_campaign": {},
           "by_group": {},
           "by_ad": {
@@ -32238,10 +32238,10 @@
       },
       "lead_attribution": {
         "summary": {
-          "total": 726,
+          "total": 728,
           "with_yclid": 78,
           "exact_id_matches_available": 147,
-          "unmatched": 579,
+          "unmatched": 581,
           "by_campaign": {},
           "by_group": {},
           "by_ad": {
@@ -32326,7 +32326,7 @@
             "1925509958503689700": 1
           }
         },
-        "lead_count": 726
+        "lead_count": 728
       }
     }
   },
@@ -32334,11 +32334,11 @@
     "row_count": 19146,
     "totals": {
       "cost": 2118257.43,
-      "impressions": 6074724,
+      "impressions": 6075271,
       "clicks": 79877,
       "ctr": 1.31,
       "cpc": 26.52,
-      "direct_conversions": 20537.0,
+      "direct_conversions": 20583.0,
       "revenue": null,
       "real_leads": 147,
       "fact_cpl": 14409.91,
@@ -32347,7 +32347,7 @@
     "breakdown": [
       {
         "cost": 357950.51,
-        "impressions": 1314495,
+        "impressions": 1314628,
         "clicks": 10483,
         "ctr": 0.8,
         "cpc": 34.15,
@@ -32423,11 +32423,11 @@
       },
       {
         "cost": 48994.99,
-        "impressions": 222675,
+        "impressions": 222964,
         "clicks": 5264,
         "ctr": 2.36,
         "cpc": 9.31,
-        "direct_conversions": 4774.0,
+        "direct_conversions": 4819.0,
         "revenue": null,
         "real_leads": 4,
         "fact_cpl": 12248.75,
@@ -32442,7 +32442,7 @@
       },
       {
         "cost": 46344.42,
-        "impressions": 219791,
+        "impressions": 219793,
         "clicks": 1230,
         "ctr": 0.56,
         "cpc": 37.68,
@@ -32480,7 +32480,7 @@
       },
       {
         "cost": 41967.77,
-        "impressions": 275551,
+        "impressions": 275673,
         "clicks": 2971,
         "ctr": 1.08,
         "cpc": 14.13,
@@ -32822,7 +32822,7 @@
       },
       {
         "cost": 14220.09,
-        "impressions": 119450,
+        "impressions": 119451,
         "clicks": 866,
         "ctr": 0.72,
         "cpc": 16.42,
@@ -32845,7 +32845,7 @@
         "clicks": 1724,
         "ctr": 2.83,
         "cpc": 8.12,
-        "direct_conversions": 1663.0,
+        "direct_conversions": 1664.0,
         "revenue": null,
         "real_leads": 2,
         "fact_cpl": 7002.01,
@@ -41854,7 +41854,7 @@
       "rows": [
         {
           "cost": 357950.51,
-          "impressions": 1314495,
+          "impressions": 1314628,
           "clicks": 10483,
           "ctr": 0.8,
           "cpc": 34.15,
@@ -41930,11 +41930,11 @@
         },
         {
           "cost": 48994.99,
-          "impressions": 222675,
+          "impressions": 222964,
           "clicks": 5264,
           "ctr": 2.36,
           "cpc": 9.31,
-          "direct_conversions": 4774.0,
+          "direct_conversions": 4819.0,
           "revenue": null,
           "real_leads": 4,
           "fact_cpl": 12248.75,
@@ -41949,7 +41949,7 @@
         },
         {
           "cost": 46344.42,
-          "impressions": 219791,
+          "impressions": 219793,
           "clicks": 1230,
           "ctr": 0.56,
           "cpc": 37.68,
@@ -41987,7 +41987,7 @@
         },
         {
           "cost": 41967.77,
-          "impressions": 275551,
+          "impressions": 275673,
           "clicks": 2971,
           "ctr": 1.08,
           "cpc": 14.13,
@@ -42253,7 +42253,7 @@
         },
         {
           "cost": 14220.09,
-          "impressions": 119450,
+          "impressions": 119451,
           "clicks": 866,
           "ctr": 0.72,
           "cpc": 16.42,
@@ -42276,7 +42276,7 @@
           "clicks": 1724,
           "ctr": 2.83,
           "cpc": 8.12,
-          "direct_conversions": 1663.0,
+          "direct_conversions": 1664.0,
           "revenue": null,
           "real_leads": 2,
           "fact_cpl": 7002.01,
@@ -42425,10 +42425,10 @@
       ]
     },
     "summary": {
-      "total": 726,
+      "total": 728,
       "with_yclid": 78,
       "exact_id_matches_available": 147,
-      "unmatched": 579,
+      "unmatched": 581,
       "by_campaign": {},
       "by_group": {},
       "by_ad": {
@@ -42517,7 +42517,7 @@
       "campaigns": [
         {
           "cost": 432269.48,
-          "impressions": 1966286,
+          "impressions": 1966419,
           "clicks": 14898,
           "ctr": 0.76,
           "cpc": 29.02,
@@ -42531,7 +42531,7 @@
         },
         {
           "cost": 381840.7,
-          "impressions": 2173607,
+          "impressions": 2173732,
           "clicks": 29322,
           "ctr": 1.35,
           "cpc": 13.02,
@@ -42573,11 +42573,11 @@
         },
         {
           "cost": 211117.96,
-          "impressions": 1253646,
+          "impressions": 1253935,
           "clicks": 19333,
           "ctr": 1.54,
           "cpc": 10.92,
-          "direct_conversions": 17626.0,
+          "direct_conversions": 17672.0,
           "revenue": null,
           "real_leads": 0,
           "fact_cpl": null,
@@ -42701,7 +42701,7 @@
       "groups": [
         {
           "cost": 423261.14,
-          "impressions": 1772727,
+          "impressions": 1772860,
           "clicks": 14845,
           "ctr": 0.84,
           "cpc": 28.51,
@@ -42797,7 +42797,7 @@
         },
         {
           "cost": 51782.56,
-          "impressions": 311338,
+          "impressions": 311339,
           "clicks": 4841,
           "ctr": 1.55,
           "cpc": 10.7,
@@ -42813,11 +42813,11 @@
         },
         {
           "cost": 50421.95,
-          "impressions": 228891,
+          "impressions": 229180,
           "clicks": 5726,
           "ctr": 2.5,
           "cpc": 8.81,
-          "direct_conversions": 5276.0,
+          "direct_conversions": 5321.0,
           "revenue": null,
           "real_leads": 0,
           "fact_cpl": null,
@@ -42829,7 +42829,7 @@
         },
         {
           "cost": 49216.19,
-          "impressions": 242690,
+          "impressions": 242692,
           "clicks": 1289,
           "ctr": 0.53,
           "cpc": 38.18,
@@ -42845,7 +42845,7 @@
         },
         {
           "cost": 41967.77,
-          "impressions": 275551,
+          "impressions": 275673,
           "clicks": 2971,
           "ctr": 1.08,
           "cpc": 14.13,
@@ -43137,7 +43137,7 @@
           "clicks": 1937,
           "ctr": 2.96,
           "cpc": 8.1,
-          "direct_conversions": 1864.0,
+          "direct_conversions": 1865.0,
           "revenue": null,
           "real_leads": 0,
           "fact_cpl": null,
@@ -51135,7 +51135,7 @@
       "ads": [
         {
           "cost": 357950.51,
-          "impressions": 1314495,
+          "impressions": 1314628,
           "clicks": 10483,
           "ctr": 0.8,
           "cpc": 34.15,
@@ -51203,11 +51203,11 @@
         },
         {
           "cost": 48994.99,
-          "impressions": 222675,
+          "impressions": 222964,
           "clicks": 5264,
           "ctr": 2.36,
           "cpc": 9.31,
-          "direct_conversions": 4774.0,
+          "direct_conversions": 4819.0,
           "revenue": null,
           "real_leads": 4,
           "fact_cpl": 12248.75,
@@ -51220,7 +51220,7 @@
         },
         {
           "cost": 46344.42,
-          "impressions": 219791,
+          "impressions": 219793,
           "clicks": 1230,
           "ctr": 0.56,
           "cpc": 37.68,
@@ -51254,7 +51254,7 @@
         },
         {
           "cost": 41967.77,
-          "impressions": 275551,
+          "impressions": 275673,
           "clicks": 2971,
           "ctr": 1.08,
           "cpc": 14.13,
@@ -51560,7 +51560,7 @@
         },
         {
           "cost": 14220.09,
-          "impressions": 119450,
+          "impressions": 119451,
           "clicks": 866,
           "ctr": 0.72,
           "cpc": 16.42,
@@ -51581,7 +51581,7 @@
           "clicks": 1724,
           "ctr": 2.83,
           "cpc": 8.12,
-          "direct_conversions": 1663.0,
+          "direct_conversions": 1664.0,
           "revenue": null,
           "real_leads": 2,
           "fact_cpl": 7002.01,
@@ -69399,10 +69399,10 @@
     "historical_backfill": false,
     "start_date": "2026-09-05",
     "summary": {
-      "total": 726,
+      "total": 728,
       "with_yclid": 78,
       "exact_id_matches_available": 147,
-      "unmatched": 579,
+      "unmatched": 581,
       "by_campaign": {},
       "by_group": {},
       "by_ad": {
@@ -88318,8 +88318,8 @@
         "metrika_client_id_sha256": "62cd339fa1797adf4308cc50571c07c6483962933d7f85e99cd85b132d1506b6",
         "form_submit_timestamp": 1795853830,
         "event_type": "Корпоратив",
-        "status": "ALARM_NO_CRM",
-        "crm_found": false,
+        "status": "LATE_CRM",
+        "crm_found": true,
         "crm_status": "",
         "utm_source": "yandex_direct",
         "utm_medium": "cpc",
@@ -88433,6 +88433,58 @@
         "has_callibri": false,
         "advertising_id_source": "",
         "attribution_method": "client_id_not_in_metrika_map"
+      },
+      {
+        "lead_id": "1a5afb4728f80464",
+        "created_at": "2026-11-29T14:18:04+03:00",
+        "created_ts": 1795951084,
+        "source": "Заявки хост",
+        "channel": "MAX",
+        "has_yclid": false,
+        "yclid_sha256": "",
+        "has_metrika_client_id": false,
+        "metrika_client_id_sha256": "",
+        "form_submit_timestamp": null,
+        "event_type": "Свадьба",
+        "status": "PENDING",
+        "crm_found": false,
+        "crm_status": "",
+        "utm_source": "",
+        "utm_medium": "",
+        "utm_campaign": "",
+        "campaign_id": "",
+        "group_id": "",
+        "ad_id": "",
+        "has_callibri": false,
+        "advertising_id_source": "",
+        "callibri_match_status": "no_callibri_phone_match",
+        "attribution_method": "no_client_id"
+      },
+      {
+        "lead_id": "4df2c6692722fe7c",
+        "created_at": "2026-11-29T14:34:40+03:00",
+        "created_ts": 1795952080,
+        "source": "Заявки хост",
+        "channel": "MAX",
+        "has_yclid": false,
+        "yclid_sha256": "",
+        "has_metrika_client_id": false,
+        "metrika_client_id_sha256": "",
+        "form_submit_timestamp": null,
+        "event_type": "",
+        "status": "PENDING",
+        "crm_found": false,
+        "crm_status": "",
+        "utm_source": "",
+        "utm_medium": "",
+        "utm_campaign": "",
+        "campaign_id": "",
+        "group_id": "",
+        "ad_id": "",
+        "has_callibri": false,
+        "advertising_id_source": "",
+        "callibri_match_status": "no_callibri_phone_match",
+        "attribution_method": "no_client_id"
       }
     ]
   },
@@ -88441,18 +88493,27 @@
       "today": {
         "start": "2026-11-29",
         "end": "2026-11-29",
-        "real_leads": 0,
-        "status": {},
-        "source": {},
-        "event": {},
-        "channel": {}
+        "real_leads": 2,
+        "status": {
+          "PENDING": 2
+        },
+        "source": {
+          "Заявки хост": 2
+        },
+        "event": {
+          "Свадьба": 1,
+          "Не определено": 1
+        },
+        "channel": {
+          "MAX": 2
+        }
       },
       "yesterday": {
         "start": "2026-11-28",
         "end": "2026-11-28",
         "real_leads": 5,
         "status": {
-          "ALARM_NO_CRM": 1,
+          "LATE_CRM": 1,
           "OK": 4
         },
         "source": {
@@ -88472,16 +88533,16 @@
       "7": {
         "start": "2026-11-23",
         "end": "2026-11-29",
-        "real_leads": 46,
+        "real_leads": 48,
         "status": {
           "OK": 38,
-          "LATE_CRM": 5,
+          "LATE_CRM": 6,
           "-": 2,
-          "ALARM_NO_CRM": 1
+          "PENDING": 2
         },
         "source": {
           "САЙТ ТИЛЬДА": 18,
-          "Заявки хост": 22,
+          "Заявки хост": 24,
           "Заявка с ТГ": 2,
           "MARQUIZ": 1,
           "Тильда Веранда": 2,
@@ -88490,29 +88551,29 @@
         "event": {
           "Юбилей": 2,
           "Корпоратив": 27,
-          "Свадьба": 11,
+          "Свадьба": 12,
           "Бизнес мероприятие": 3,
-          "Не определено": 1
+          "Не определено": 2
         },
         "channel": {
           "TELEGRAM": 19,
-          "MAX": 27
+          "MAX": 29
         }
       },
       "30": {
         "start": "2026-10-31",
         "end": "2026-11-29",
-        "real_leads": 199,
+        "real_leads": 201,
         "status": {
           "OK": 166,
-          "LATE_CRM": 27,
+          "LATE_CRM": 28,
           "-": 5,
-          "ALARM_NO_CRM": 1
+          "PENDING": 2
         },
         "source": {
           "MARQUIZ": 5,
           "САЙТ ТИЛЬДА": 54,
-          "Заявки хост": 129,
+          "Заявки хост": 131,
           "Заявка с ТГ": 4,
           "WedWed": 1,
           "Тильда Веранда": 5,
@@ -88520,33 +88581,34 @@
         },
         "event": {
           "Корпоратив": 100,
-          "Свадьба": 45,
+          "Свадьба": 46,
           "Бизнес мероприятие": 11,
           "Юбилей": 27,
-          "Не определено": 5,
+          "Не определено": 6,
           "Выпускной": 3,
           "Детский праздник": 2,
           "Съёмки": 1
         },
         "channel": {
           "TELEGRAM": 59,
-          "MAX": 140
+          "MAX": 142
         }
       },
       "all": {
         "start": "2026-07-01",
-        "end": "2026-11-28",
-        "real_leads": 1202,
+        "end": "2026-11-29",
+        "real_leads": 1204,
         "status": {
-          "LATE_CRM": 202,
-          "ALARM_NO_CRM": 3,
+          "LATE_CRM": 203,
+          "ALARM_NO_CRM": 2,
           "-": 62,
-          "OK": 935
+          "OK": 935,
+          "PENDING": 2
         },
         "source": {
           "САЙТ ТИЛЬДА": 306,
           "Тильда Веранда": 56,
-          "Заявки хост": 694,
+          "Заявки хост": 696,
           "Заявка с ТГ": 43,
           "WedWed": 17,
           "С улицы": 3,
@@ -88560,8 +88622,8 @@
         "event": {
           "Юбилей": 203,
           "Корпоратив": 443,
-          "Свадьба": 321,
-          "Не определено": 82,
+          "Свадьба": 322,
+          "Не определено": 83,
           "Бизнес мероприятие": 64,
           "Детский праздник": 8,
           "Съёмки": 3,
@@ -88572,7 +88634,7 @@
         },
         "channel": {
           "TELEGRAM": 361,
-          "MAX": 841
+          "MAX": 843
         }
       }
     },
