@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "source_report_type": "AD_PERFORMANCE_REPORT",
-  "rows": 21082,
+  "rows": 21245,
   "date_min": "2026-09-05",
-  "date_max": "2026-12-09",
+  "date_max": "2026-12-10",
   "required_fields_missing": [],
   "unique_campaigns_with_activity": 13,
-  "unique_groups_with_activity": 540,
-  "unique_ads_with_activity": 1097,
+  "unique_groups_with_activity": 543,
+  "unique_ads_with_activity": 1101,
   "duplicate_date_ad_keys": [],
   "totals": {
-    "impressions": 6943895,
-    "clicks": 92405,
-    "cost": 2389201.77,
-    "conversions": 22445.0
+    "impressions": 6972522,
+    "clicks": 92858,
+    "cost": 2398051.46,
+    "conversions": 22455.0
   },
   "active_campaigns_total": 10,
   "active_campaigns_with_activity_in_period": 10,
