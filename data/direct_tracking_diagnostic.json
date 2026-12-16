@@ -357,7 +357,7 @@
       "campaign_id": "715589369",
       "campaign_name": "Поиск Корпоративы (ОЗК)",
       "type": "TEXT_CAMPAIGN",
-      "state": "ON",
+      "state": "SUSPENDED",
       "status": "ACCEPTED",
       "metrika_counter_ids": [
         52597240,
