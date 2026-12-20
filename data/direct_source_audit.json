@@ -10,10 +10,10 @@
   "unique_ads_with_activity": 1168,
   "duplicate_date_ad_keys": [],
   "totals": {
-    "impressions": 7510844,
+    "impressions": 7510924,
     "clicks": 101976,
     "cost": 2637981.29,
-    "conversions": 24433.0
+    "conversions": 24435.0
   },
   "active_campaigns_total": 9,
   "active_campaigns_with_activity_in_period": 9,
