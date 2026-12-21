@@ -322,7 +322,7 @@
       "campaign_name": "Поиск Банкеты квиз( конверсии)",
       "type": "TEXT_CAMPAIGN",
       "state": "SUSPENDED",
-      "status": "MODERATION",
+      "status": "ACCEPTED",
       "metrika_counter_ids": [
         110789048,
         60220033
@@ -358,7 +358,7 @@
       "campaign_name": "Поиск Корпоративы (ОЗК)",
       "type": "TEXT_CAMPAIGN",
       "state": "SUSPENDED",
-      "status": "MODERATION",
+      "status": "ACCEPTED",
       "metrika_counter_ids": [
         52597240,
         60220033
