@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T22:18:57+00:00",
+  "generated_at": "2026-12-21T02:00:01+00:00",
   "project": "advertising-control-pages",
   "client_login": "e-20027205",
   "data_sources": {
@@ -8,8 +8,8 @@
       "status": "ok",
       "message": "Yandex Direct report downloaded.",
       "http_status": 200,
-      "request_id": "1384721776174065438",
-      "updated_at": "2026-12-20T22:18:47+00:00",
+      "request_id": "5000483183031946938",
+      "updated_at": "2026-12-21T01:59:56+00:00",
       "report_type": "AD_PERFORMANCE_REPORT",
       "date_range": "2026-09-05..2026-12-21"
     },
@@ -36490,10 +36490,10 @@
     }
   },
   "direct": {
-    "row_count": 23636,
+    "row_count": 23637,
     "totals": {
       "cost": 2637981.29,
-      "impressions": 7510934,
+      "impressions": 7510938,
       "clicks": 101977,
       "ctr": 1.36,
       "cpc": 25.87,
@@ -36506,7 +36506,7 @@
     "breakdown": [
       {
         "cost": 464056.63,
-        "impressions": 1729997,
+        "impressions": 1729998,
         "clicks": 13211,
         "ctr": 0.76,
         "cpc": 35.13,
@@ -37038,7 +37038,7 @@
       },
       {
         "cost": 15987.34,
-        "impressions": 49481,
+        "impressions": 49484,
         "clicks": 2246,
         "ctr": 4.54,
         "cpc": 7.12,
@@ -46013,7 +46013,7 @@
       "rows": [
         {
           "cost": 464056.63,
-          "impressions": 1729997,
+          "impressions": 1729998,
           "clicks": 13211,
           "ctr": 0.76,
           "cpc": 35.13,
@@ -46683,7 +46683,7 @@
       "campaigns": [
         {
           "cost": 569923.15,
-          "impressions": 2493145,
+          "impressions": 2493146,
           "clicks": 20735,
           "ctr": 0.83,
           "cpc": 27.49,
@@ -46739,7 +46739,7 @@
         },
         {
           "cost": 258740.92,
-          "impressions": 1484753,
+          "impressions": 1484756,
           "clicks": 23214,
           "ctr": 1.56,
           "cpc": 11.15,
@@ -46867,7 +46867,7 @@
       "groups": [
         {
           "cost": 560098.55,
-          "impressions": 2292809,
+          "impressions": 2292810,
           "clicks": 20679,
           "ctr": 0.9,
           "cpc": 27.09,
@@ -47379,7 +47379,7 @@
         },
         {
           "cost": 16700.38,
-          "impressions": 52714,
+          "impressions": 52717,
           "clicks": 2506,
           "ctr": 4.75,
           "cpc": 6.66,
@@ -55781,7 +55781,7 @@
       "ads": [
         {
           "cost": 464056.63,
-          "impressions": 1729997,
+          "impressions": 1729998,
           "clicks": 13211,
           "ctr": 0.76,
           "cpc": 35.13,
@@ -56257,7 +56257,7 @@
         },
         {
           "cost": 15987.34,
-          "impressions": 49481,
+          "impressions": 49484,
           "clicks": 2246,
           "ctr": 4.54,
           "cpc": 7.12,
