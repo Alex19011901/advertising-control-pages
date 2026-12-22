@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T18:53:03+00:00",
+  "generated_at": "2026-12-22T01:21:01+00:00",
   "project": "advertising-control-pages",
   "client_login": "e-20027205",
   "data_sources": {
@@ -8,10 +8,10 @@
       "status": "ok",
       "message": "Yandex Direct report downloaded.",
       "http_status": 200,
-      "request_id": "2658170639449451731",
-      "updated_at": "2026-12-21T18:52:57+00:00",
+      "request_id": "6070608966274717515",
+      "updated_at": "2026-12-22T01:20:54+00:00",
       "report_type": "AD_PERFORMANCE_REPORT",
-      "date_range": "2026-09-05..2026-12-21"
+      "date_range": "2026-09-05..2026-12-22"
     },
     "lead_control": {
       "status": "ok",
@@ -85,8 +85,8 @@
             "tilda_submit_visit_not_in_metrika_map": 1
           },
           "today": {
-            "total": 3,
-            "with_client_id": 3,
+            "total": 0,
+            "with_client_id": 0,
             "without_client_id": 0,
             "metrika_matched": 0
           },
@@ -149,10 +149,10 @@
             "no_phone_or_time": 1
           },
           "today": {
-            "total": 3,
-            "with_ad_ids": 1,
-            "without_ad_ids": 2,
-            "with_callibri": 1
+            "total": 0,
+            "with_ad_ids": 0,
+            "without_ad_ids": 0,
+            "with_callibri": 0
           },
           "last_7_days": {
             "total": 15,
@@ -218,7 +218,7 @@
   },
   "kpi": {
     "cost": 733928.43,
-    "impressions": 1898600,
+    "impressions": 1898613,
     "clicks": 26638,
     "ctr": 1.4,
     "cpc": 27.55,
@@ -237,7 +237,7 @@
       "end": "2026-12-21",
       "kpi": {
         "cost": 30524.83,
-        "impressions": 100860,
+        "impressions": 100873,
         "clicks": 951,
         "ctr": 0.94,
         "cpc": 32.1,
@@ -254,7 +254,7 @@
         "row_count": 203,
         "totals": {
           "cost": 30524.83,
-          "impressions": 100860,
+          "impressions": 100873,
           "clicks": 951,
           "ctr": 0.94,
           "cpc": 32.1,
@@ -267,7 +267,7 @@
         "breakdown": [
           {
             "cost": 6553.16,
-            "impressions": 34869,
+            "impressions": 34871,
             "clicks": 127,
             "ctr": 0.36,
             "cpc": 51.6,
@@ -286,7 +286,7 @@
           },
           {
             "cost": 3592.25,
-            "impressions": 16570,
+            "impressions": 16573,
             "clicks": 275,
             "ctr": 1.66,
             "cpc": 13.06,
@@ -305,7 +305,7 @@
           },
           {
             "cost": 2431.31,
-            "impressions": 21319,
+            "impressions": 21320,
             "clicks": 103,
             "ctr": 0.48,
             "cpc": 23.6,
@@ -419,7 +419,7 @@
           },
           {
             "cost": 746.32,
-            "impressions": 1927,
+            "impressions": 1928,
             "clicks": 100,
             "ctr": 5.19,
             "cpc": 7.46,
@@ -590,7 +590,7 @@
           },
           {
             "cost": 493.41,
-            "impressions": 2948,
+            "impressions": 2952,
             "clicks": 65,
             "ctr": 2.2,
             "cpc": 7.59,
@@ -609,7 +609,7 @@
           },
           {
             "cost": 411.26,
-            "impressions": 1263,
+            "impressions": 1264,
             "clicks": 37,
             "ctr": 2.93,
             "cpc": 11.12,
@@ -1008,7 +1008,7 @@
           },
           {
             "cost": 49.2,
-            "impressions": 616,
+            "impressions": 617,
             "clicks": 4,
             "ctr": 0.65,
             "cpc": 12.3,
@@ -4131,7 +4131,7 @@
           "rows": [
             {
               "cost": 3592.25,
-              "impressions": 16570,
+              "impressions": 16573,
               "clicks": 275,
               "ctr": 1.66,
               "cpc": 13.06,
@@ -6946,7 +6946,7 @@
       "end": "2026-12-21",
       "kpi": {
         "cost": 169389.37,
-        "impressions": 389767,
+        "impressions": 389780,
         "clicks": 5668,
         "ctr": 1.45,
         "cpc": 29.89,
@@ -6963,7 +6963,7 @@
         "row_count": 1713,
         "totals": {
           "cost": 169389.37,
-          "impressions": 389767,
+          "impressions": 389780,
           "clicks": 5668,
           "ctr": 1.45,
           "cpc": 29.89,
@@ -6976,7 +6976,7 @@
         "breakdown": [
           {
             "cost": 39435.94,
-            "impressions": 127467,
+            "impressions": 127469,
             "clicks": 681,
             "ctr": 0.53,
             "cpc": 57.91,
@@ -6995,7 +6995,7 @@
           },
           {
             "cost": 15412.26,
-            "impressions": 51381,
+            "impressions": 51384,
             "clicks": 1336,
             "ctr": 2.6,
             "cpc": 11.54,
@@ -7033,7 +7033,7 @@
           },
           {
             "cost": 6446.04,
-            "impressions": 39302,
+            "impressions": 39303,
             "clicks": 339,
             "ctr": 0.86,
             "cpc": 19.01,
@@ -7185,7 +7185,7 @@
           },
           {
             "cost": 2374.24,
-            "impressions": 7624,
+            "impressions": 7625,
             "clicks": 228,
             "ctr": 2.99,
             "cpc": 10.41,
@@ -7261,7 +7261,7 @@
           },
           {
             "cost": 2130.8,
-            "impressions": 5897,
+            "impressions": 5898,
             "clicks": 274,
             "ctr": 4.65,
             "cpc": 7.78,
@@ -7584,7 +7584,7 @@
           },
           {
             "cost": 1384.94,
-            "impressions": 6056,
+            "impressions": 6057,
             "clicks": 37,
             "ctr": 0.61,
             "cpc": 37.43,
@@ -7622,7 +7622,7 @@
           },
           {
             "cost": 1328.36,
-            "impressions": 5809,
+            "impressions": 5813,
             "clicks": 144,
             "ctr": 2.48,
             "cpc": 9.22,
@@ -16483,7 +16483,7 @@
           "rows": [
             {
               "cost": 39435.94,
-              "impressions": 127467,
+              "impressions": 127469,
               "clicks": 681,
               "ctr": 0.53,
               "cpc": 57.91,
@@ -16502,7 +16502,7 @@
             },
             {
               "cost": 15412.26,
-              "impressions": 51381,
+              "impressions": 51384,
               "clicks": 1336,
               "ctr": 2.6,
               "cpc": 11.54,
@@ -16660,7 +16660,7 @@
       "end": "2026-12-21",
       "kpi": {
         "cost": 733928.43,
-        "impressions": 1898600,
+        "impressions": 1898613,
         "clicks": 26638,
         "ctr": 1.4,
         "cpc": 27.55,
@@ -16677,7 +16677,7 @@
         "row_count": 6112,
         "totals": {
           "cost": 733928.43,
-          "impressions": 1898600,
+          "impressions": 1898613,
           "clicks": 26638,
           "ctr": 1.4,
           "cpc": 27.55,
@@ -16690,7 +16690,7 @@
         "breakdown": [
           {
             "cost": 152032.96,
-            "impressions": 581033,
+            "impressions": 581035,
             "clicks": 3418,
             "ctr": 0.59,
             "cpc": 44.48,
@@ -16785,7 +16785,7 @@
           },
           {
             "cost": 18265.1,
-            "impressions": 59732,
+            "impressions": 59735,
             "clicks": 1654,
             "ctr": 2.77,
             "cpc": 11.04,
@@ -16861,7 +16861,7 @@
           },
           {
             "cost": 8858.87,
-            "impressions": 54609,
+            "impressions": 54610,
             "clicks": 523,
             "ctr": 0.96,
             "cpc": 16.94,
@@ -17089,7 +17089,7 @@
           },
           {
             "cost": 5726.57,
-            "impressions": 29082,
+            "impressions": 29083,
             "clicks": 160,
             "ctr": 0.55,
             "cpc": 35.79,
@@ -17165,7 +17165,7 @@
           },
           {
             "cost": 4673.72,
-            "impressions": 24001,
+            "impressions": 24005,
             "clicks": 270,
             "ctr": 1.12,
             "cpc": 17.31,
@@ -17488,7 +17488,7 @@
           },
           {
             "cost": 3133.62,
-            "impressions": 12894,
+            "impressions": 12895,
             "clicks": 343,
             "ctr": 2.66,
             "cpc": 9.14,
@@ -17792,7 +17792,7 @@
           },
           {
             "cost": 2525.94,
-            "impressions": 9418,
+            "impressions": 9419,
             "clicks": 232,
             "ctr": 2.46,
             "cpc": 10.89,
@@ -26197,7 +26197,7 @@
           "rows": [
             {
               "cost": 152032.96,
-              "impressions": 581033,
+              "impressions": 581035,
               "clicks": 3418,
               "ctr": 0.59,
               "cpc": 44.48,
@@ -26273,7 +26273,7 @@
             },
             {
               "cost": 18265.1,
-              "impressions": 59732,
+              "impressions": 59735,
               "clicks": 1654,
               "ctr": 2.77,
               "cpc": 11.04,
@@ -26691,7 +26691,7 @@
       "end": "2026-12-21",
       "kpi": {
         "cost": 2668506.12,
-        "impressions": 7611792,
+        "impressions": 7611805,
         "clicks": 102927,
         "ctr": 1.35,
         "cpc": 25.93,
@@ -26708,7 +26708,7 @@
         "row_count": 23837,
         "totals": {
           "cost": 2668506.12,
-          "impressions": 7611792,
+          "impressions": 7611805,
           "clicks": 102927,
           "ctr": 1.35,
           "cpc": 25.93,
@@ -26721,7 +26721,7 @@
         "breakdown": [
           {
             "cost": 470609.79,
-            "impressions": 1764865,
+            "impressions": 1764867,
             "clicks": 13338,
             "ctr": 0.76,
             "cpc": 35.28,
@@ -26949,7 +26949,7 @@
           },
           {
             "cost": 36334.25,
-            "impressions": 223779,
+            "impressions": 223780,
             "clicks": 2229,
             "ctr": 1.0,
             "cpc": 16.3,
@@ -27082,7 +27082,7 @@
           },
           {
             "cost": 22402.17,
-            "impressions": 168134,
+            "impressions": 168135,
             "clicks": 1375,
             "ctr": 0.82,
             "cpc": 16.29,
@@ -27196,7 +27196,7 @@
           },
           {
             "cost": 19579.59,
-            "impressions": 66051,
+            "impressions": 66054,
             "clicks": 2521,
             "ctr": 3.82,
             "cpc": 7.77,
@@ -27633,7 +27633,7 @@
           },
           {
             "cost": 11762.57,
-            "impressions": 56449,
+            "impressions": 56453,
             "clicks": 694,
             "ctr": 1.23,
             "cpc": 16.95,
@@ -27823,7 +27823,7 @@
           },
           {
             "cost": 9618.98,
-            "impressions": 68925,
+            "impressions": 68926,
             "clicks": 1079,
             "ctr": 1.57,
             "cpc": 8.91,
@@ -29685,7 +29685,7 @@
           },
           {
             "cost": 2701.48,
-            "impressions": 14930,
+            "impressions": 14931,
             "clicks": 247,
             "ctr": 1.65,
             "cpc": 10.94,
@@ -36228,7 +36228,7 @@
           "rows": [
             {
               "cost": 470609.79,
-              "impressions": 1764865,
+              "impressions": 1764867,
               "clicks": 13338,
               "ctr": 0.76,
               "cpc": 35.28,
@@ -36456,7 +36456,7 @@
             },
             {
               "cost": 36334.25,
-              "impressions": 223779,
+              "impressions": 223780,
               "clicks": 2229,
               "ctr": 1.0,
               "cpc": 16.3,
@@ -36551,7 +36551,7 @@
             },
             {
               "cost": 22402.17,
-              "impressions": 168134,
+              "impressions": 168135,
               "clicks": 1375,
               "ctr": 0.82,
               "cpc": 16.29,
@@ -36627,7 +36627,7 @@
             },
             {
               "cost": 19579.59,
-              "impressions": 66051,
+              "impressions": 66054,
               "clicks": 2521,
               "ctr": 3.82,
               "cpc": 7.77,
@@ -36999,14 +36999,14 @@
     }
   },
   "direct": {
-    "row_count": 23837,
+    "row_count": 23847,
     "totals": {
       "cost": 2668506.12,
-      "impressions": 7611792,
-      "clicks": 102927,
+      "impressions": 7611865,
+      "clicks": 102928,
       "ctr": 1.35,
       "cpc": 25.93,
-      "direct_conversions": 24771.0,
+      "direct_conversions": 24772.0,
       "revenue": null,
       "real_leads": 171,
       "fact_cpl": 15605.3,
@@ -37015,7 +37015,7 @@
     "breakdown": [
       {
         "cost": 470609.79,
-        "impressions": 1764865,
+        "impressions": 1764869,
         "clicks": 13338,
         "ctr": 0.76,
         "cpc": 35.28,
@@ -37243,7 +37243,7 @@
       },
       {
         "cost": 36334.25,
-        "impressions": 223779,
+        "impressions": 223780,
         "clicks": 2229,
         "ctr": 1.0,
         "cpc": 16.3,
@@ -37376,7 +37376,7 @@
       },
       {
         "cost": 22402.17,
-        "impressions": 168134,
+        "impressions": 168135,
         "clicks": 1375,
         "ctr": 0.82,
         "cpc": 16.29,
@@ -37490,7 +37490,7 @@
       },
       {
         "cost": 19579.59,
-        "impressions": 66051,
+        "impressions": 66055,
         "clicks": 2521,
         "ctr": 3.82,
         "cpc": 7.77,
@@ -37927,7 +37927,7 @@
       },
       {
         "cost": 11762.57,
-        "impressions": 56449,
+        "impressions": 56453,
         "clicks": 694,
         "ctr": 1.23,
         "cpc": 16.95,
@@ -38117,7 +38117,7 @@
       },
       {
         "cost": 9618.98,
-        "impressions": 68925,
+        "impressions": 68926,
         "clicks": 1079,
         "ctr": 1.57,
         "cpc": 8.91,
@@ -39979,7 +39979,7 @@
       },
       {
         "cost": 2701.48,
-        "impressions": 14930,
+        "impressions": 14933,
         "clicks": 247,
         "ctr": 1.65,
         "cpc": 10.94,
@@ -40986,11 +40986,11 @@
       },
       {
         "cost": 1830.0,
-        "impressions": 2977,
-        "clicks": 77,
-        "ctr": 2.59,
-        "cpc": 23.77,
-        "direct_conversions": 73.0,
+        "impressions": 3003,
+        "clicks": 78,
+        "ctr": 2.6,
+        "cpc": 23.46,
+        "direct_conversions": 74.0,
         "revenue": null,
         "real_leads": null,
         "fact_cpl": null,
@@ -41860,9 +41860,9 @@
       },
       {
         "cost": 1207.65,
-        "impressions": 3841,
+        "impressions": 3842,
         "clicks": 145,
-        "ctr": 3.78,
+        "ctr": 3.77,
         "cpc": 8.33,
         "direct_conversions": 150.0,
         "revenue": null,
@@ -46522,7 +46522,7 @@
       "rows": [
         {
           "cost": 470609.79,
-          "impressions": 1764865,
+          "impressions": 1764869,
           "clicks": 13338,
           "ctr": 0.76,
           "cpc": 35.28,
@@ -46750,7 +46750,7 @@
         },
         {
           "cost": 36334.25,
-          "impressions": 223779,
+          "impressions": 223780,
           "clicks": 2229,
           "ctr": 1.0,
           "cpc": 16.3,
@@ -46845,7 +46845,7 @@
         },
         {
           "cost": 22402.17,
-          "impressions": 168134,
+          "impressions": 168135,
           "clicks": 1375,
           "ctr": 0.82,
           "cpc": 16.29,
@@ -46921,7 +46921,7 @@
         },
         {
           "cost": 19579.59,
-          "impressions": 66051,
+          "impressions": 66055,
           "clicks": 2521,
           "ctr": 3.82,
           "cpc": 7.77,
@@ -47193,7 +47193,7 @@
       "campaigns": [
         {
           "cost": 576709.16,
-          "impressions": 2532479,
+          "impressions": 2532483,
           "clicks": 20877,
           "ctr": 0.82,
           "cpc": 27.62,
@@ -47221,7 +47221,7 @@
         },
         {
           "cost": 501514.55,
-          "impressions": 2877580,
+          "impressions": 2877590,
           "clicks": 41684,
           "ctr": 1.45,
           "cpc": 12.03,
@@ -47249,7 +47249,7 @@
         },
         {
           "cost": 262748.04,
-          "impressions": 1504602,
+          "impressions": 1504608,
           "clicks": 23517,
           "ctr": 1.56,
           "cpc": 11.17,
@@ -47361,11 +47361,11 @@
         },
         {
           "cost": 1830.0,
-          "impressions": 7443,
-          "clicks": 147,
-          "ctr": 1.98,
-          "cpc": 12.45,
-          "direct_conversions": 157.0,
+          "impressions": 7496,
+          "clicks": 148,
+          "ctr": 1.97,
+          "cpc": 12.36,
+          "direct_conversions": 158.0,
           "revenue": null,
           "real_leads": 0,
           "fact_cpl": null,
@@ -47377,7 +47377,7 @@
       "groups": [
         {
           "cost": 566810.95,
-          "impressions": 2329474,
+          "impressions": 2329478,
           "clicks": 20820,
           "ctr": 0.89,
           "cpc": 27.22,
@@ -47393,7 +47393,7 @@
         },
         {
           "cost": 106446.67,
-          "impressions": 792544,
+          "impressions": 792545,
           "clicks": 6090,
           "ctr": 0.77,
           "cpc": 17.48,
@@ -47473,7 +47473,7 @@
         },
         {
           "cost": 60039.48,
-          "impressions": 361963,
+          "impressions": 361964,
           "clicks": 5360,
           "ctr": 1.48,
           "cpc": 11.2,
@@ -47777,7 +47777,7 @@
         },
         {
           "cost": 20292.63,
-          "impressions": 69451,
+          "impressions": 69455,
           "clicks": 2781,
           "ctr": 4.0,
           "cpc": 7.3,
@@ -47841,7 +47841,7 @@
         },
         {
           "cost": 19266.15,
-          "impressions": 86806,
+          "impressions": 86807,
           "clicks": 1471,
           "ctr": 1.69,
           "cpc": 13.1,
@@ -48017,7 +48017,7 @@
         },
         {
           "cost": 13210.43,
-          "impressions": 81885,
+          "impressions": 81886,
           "clicks": 1124,
           "ctr": 1.37,
           "cpc": 11.75,
@@ -48113,7 +48113,7 @@
         },
         {
           "cost": 12069.47,
-          "impressions": 57976,
+          "impressions": 57980,
           "clicks": 709,
           "ctr": 1.22,
           "cpc": 17.02,
@@ -48593,7 +48593,7 @@
         },
         {
           "cost": 6196.43,
-          "impressions": 65522,
+          "impressions": 65525,
           "clicks": 579,
           "ctr": 0.88,
           "cpc": 10.7,
@@ -50033,11 +50033,11 @@
         },
         {
           "cost": 1830.0,
-          "impressions": 7443,
-          "clicks": 147,
-          "ctr": 1.98,
-          "cpc": 12.45,
-          "direct_conversions": 157.0,
+          "impressions": 7496,
+          "clicks": 148,
+          "ctr": 1.97,
+          "cpc": 12.36,
+          "direct_conversions": 158.0,
           "revenue": null,
           "real_leads": 0,
           "fact_cpl": null,
@@ -51889,7 +51889,7 @@
         },
         {
           "cost": 55.11,
-          "impressions": 602,
+          "impressions": 603,
           "clicks": 1,
           "ctr": 0.17,
           "cpc": 55.11,
@@ -56291,7 +56291,7 @@
       "ads": [
         {
           "cost": 470609.79,
-          "impressions": 1764865,
+          "impressions": 1764869,
           "clicks": 13338,
           "ctr": 0.76,
           "cpc": 35.28,
@@ -56495,7 +56495,7 @@
         },
         {
           "cost": 36334.25,
-          "impressions": 223779,
+          "impressions": 223780,
           "clicks": 2229,
           "ctr": 1.0,
           "cpc": 16.3,
@@ -56614,7 +56614,7 @@
         },
         {
           "cost": 22402.17,
-          "impressions": 168134,
+          "impressions": 168135,
           "clicks": 1375,
           "ctr": 0.82,
           "cpc": 16.29,
@@ -56716,7 +56716,7 @@
         },
         {
           "cost": 19579.59,
-          "impressions": 66051,
+          "impressions": 66055,
           "clicks": 2521,
           "ctr": 3.82,
           "cpc": 7.77,
@@ -57107,7 +57107,7 @@
         },
         {
           "cost": 11762.57,
-          "impressions": 56449,
+          "impressions": 56453,
           "clicks": 694,
           "ctr": 1.23,
           "cpc": 16.95,
@@ -57277,7 +57277,7 @@
         },
         {
           "cost": 9618.98,
-          "impressions": 68925,
+          "impressions": 68926,
           "clicks": 1079,
           "ctr": 1.57,
           "cpc": 8.91,
@@ -58943,7 +58943,7 @@
         },
         {
           "cost": 2701.48,
-          "impressions": 14930,
+          "impressions": 14933,
           "clicks": 247,
           "ctr": 1.65,
           "cpc": 10.94,
@@ -59844,11 +59844,11 @@
         },
         {
           "cost": 1830.0,
-          "impressions": 2977,
-          "clicks": 77,
-          "ctr": 2.59,
-          "cpc": 23.77,
-          "direct_conversions": 73.0,
+          "impressions": 3003,
+          "clicks": 78,
+          "ctr": 2.6,
+          "cpc": 23.46,
+          "direct_conversions": 74.0,
           "revenue": null,
           "real_leads": 0,
           "fact_cpl": null,
@@ -60626,9 +60626,9 @@
         },
         {
           "cost": 1207.65,
-          "impressions": 3841,
+          "impressions": 3842,
           "clicks": 145,
-          "ctr": 3.78,
+          "ctr": 3.77,
           "cpc": 8.33,
           "direct_conversions": 150.0,
           "revenue": null,
@@ -65029,9 +65029,9 @@
         },
         {
           "cost": null,
-          "impressions": 110,
+          "impressions": 111,
           "clicks": 28,
-          "ctr": 25.45,
+          "ctr": 25.23,
           "cpc": 0.0,
           "direct_conversions": 39.0,
           "revenue": null,
@@ -66440,9 +66440,9 @@
         },
         {
           "cost": null,
-          "impressions": 99,
+          "impressions": 104,
           "clicks": 17,
-          "ctr": 17.17,
+          "ctr": 16.35,
           "cpc": 0.0,
           "direct_conversions": 20.0,
           "revenue": null,
@@ -66457,7 +66457,7 @@
         },
         {
           "cost": null,
-          "impressions": 3495,
+          "impressions": 3506,
           "clicks": 21,
           "ctr": 0.6,
           "cpc": 0.0,
@@ -69415,7 +69415,7 @@
         },
         {
           "cost": null,
-          "impressions": 762,
+          "impressions": 772,
           "clicks": 4,
           "ctr": 0.52,
           "cpc": 0.0,
@@ -72135,7 +72135,7 @@
         },
         {
           "cost": null,
-          "impressions": 486,
+          "impressions": 487,
           "clicks": null,
           "ctr": 0.0,
           "cpc": null,
