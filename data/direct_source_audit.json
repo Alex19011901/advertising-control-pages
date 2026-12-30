@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_report_type": "AD_PERFORMANCE_REPORT",
-  "rows": 26143,
+  "rows": 26155,
   "date_min": "2026-09-05",
   "date_max": "2026-12-30",
   "required_fields_missing": [],
@@ -10,9 +10,9 @@
   "unique_ads_with_activity": 1245,
   "duplicate_date_ad_keys": [],
   "totals": {
-    "impressions": 8236877,
-    "clicks": 108898,
-    "cost": 2865359.65,
+    "impressions": 8236815,
+    "clicks": 108897,
+    "cost": 2865227.65,
     "conversions": 26404.0
   },
   "active_campaigns_total": 9,
