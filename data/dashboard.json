@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T08:09:04+00:00",
+  "generated_at": "2027-01-01T16:40:29+00:00",
   "project": "advertising-control-pages",
   "client_login": "e-20027205",
   "data_sources": {
@@ -8,8 +8,8 @@
       "status": "ok",
       "message": "Yandex Direct report downloaded.",
       "http_status": 200,
-      "request_id": "1126313339708692842",
-      "updated_at": "2027-01-01T08:08:55+00:00",
+      "request_id": "2911652944502619946",
+      "updated_at": "2027-01-01T16:40:21+00:00",
       "report_type": "AD_PERFORMANCE_REPORT",
       "date_range": "2026-09-05..2027-01-01"
     },
@@ -90,8 +90,8 @@
             "metrika_matched": 0
           },
           "last_7_days": {
-            "total": 7,
-            "with_client_id": 6,
+            "total": 4,
+            "with_client_id": 3,
             "without_client_id": 1,
             "metrika_matched": 0
           },
@@ -151,9 +151,9 @@
             "with_callibri": 0
           },
           "last_7_days": {
-            "total": 5,
+            "total": 4,
             "with_ad_ids": 0,
-            "without_ad_ids": 5,
+            "without_ad_ids": 4,
             "with_callibri": 0
           },
           "latest": [
