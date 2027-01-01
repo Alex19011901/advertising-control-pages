@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T18:39:38+00:00",
+  "generated_at": "2027-01-01T00:24:33+00:00",
   "project": "advertising-control-pages",
   "client_login": "e-20027205",
   "data_sources": {
@@ -8,10 +8,10 @@
       "status": "ok",
       "message": "Yandex Direct report downloaded.",
       "http_status": 200,
-      "request_id": "9172854905897940240",
-      "updated_at": "2026-12-31T18:39:32+00:00",
+      "request_id": "4173173402486911008",
+      "updated_at": "2027-01-01T00:24:26+00:00",
       "report_type": "AD_PERFORMANCE_REPORT",
-      "date_range": "2026-09-05..2026-12-31"
+      "date_range": "2026-09-05..2027-01-01"
     },
     "lead_control": {
       "status": "ok",
