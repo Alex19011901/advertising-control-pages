@@ -2,11 +2,11 @@
   "status": "ok",
   "message": "Yandex Direct report downloaded.",
   "client_login": "e-20027205",
-  "updated_at": "2027-01-01T16:40:21+00:00",
+  "updated_at": "2027-01-01T22:41:30+00:00",
   "http_status": 200,
-  "request_id": "2911652944502619946",
+  "request_id": "829099738453721536",
   "units": null,
   "api_access_pending": false,
   "report_type": "AD_PERFORMANCE_REPORT",
-  "date_range": "2026-09-05..2027-01-01"
+  "date_range": "2026-09-05..2027-01-02"
 }
