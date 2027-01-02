@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T22:41:38+00:00",
+  "generated_at": "2027-01-02T03:24:03+00:00",
   "project": "advertising-control-pages",
   "client_login": "e-20027205",
   "data_sources": {
@@ -8,8 +8,8 @@
       "status": "ok",
       "message": "Yandex Direct report downloaded.",
       "http_status": 200,
-      "request_id": "829099738453721536",
-      "updated_at": "2027-01-01T22:41:30+00:00",
+      "request_id": "4409542703721268737",
+      "updated_at": "2027-01-02T03:23:55+00:00",
       "report_type": "AD_PERFORMANCE_REPORT",
       "date_range": "2026-09-05..2027-01-02"
     },
@@ -29657,10 +29657,10 @@
     }
   },
   "direct": {
-    "row_count": 26449,
+    "row_count": 26450,
     "totals": {
       "cost": 2884296.72,
-      "impressions": 8298035,
+      "impressions": 8298053,
       "clicks": 109496,
       "ctr": 1.32,
       "cpc": 26.34,
@@ -33796,7 +33796,7 @@
       },
       {
         "cost": 1830.0,
-        "impressions": 3182,
+        "impressions": 3188,
         "clicks": 85,
         "ctr": 2.67,
         "cpc": 21.53,
@@ -40001,7 +40001,7 @@
         },
         {
           "cost": 1830.0,
-          "impressions": 8359,
+          "impressions": 8377,
           "clicks": 164,
           "ctr": 1.96,
           "cpc": 11.16,
@@ -42801,7 +42801,7 @@
         },
         {
           "cost": 1830.0,
-          "impressions": 8359,
+          "impressions": 8377,
           "clicks": 164,
           "ctr": 1.96,
           "cpc": 11.16,
@@ -52892,7 +52892,7 @@
         },
         {
           "cost": 1830.0,
-          "impressions": 3182,
+          "impressions": 3188,
           "clicks": 85,
           "ctr": 2.67,
           "cpc": 21.53,
@@ -58128,9 +58128,9 @@
         },
         {
           "cost": null,
-          "impressions": 111,
+          "impressions": 112,
           "clicks": 28,
-          "ctr": 25.23,
+          "ctr": 25.0,
           "cpc": 0.0,
           "direct_conversions": 39.0,
           "revenue": null,
@@ -59505,9 +59505,9 @@
         },
         {
           "cost": null,
-          "impressions": 154,
+          "impressions": 160,
           "clicks": 17,
-          "ctr": 11.04,
+          "ctr": 10.62,
           "cpc": 0.0,
           "direct_conversions": 20.0,
           "revenue": null,
@@ -59522,7 +59522,7 @@
         },
         {
           "cost": null,
-          "impressions": 4032,
+          "impressions": 4037,
           "clicks": 29,
           "ctr": 0.72,
           "cpc": 0.0,
